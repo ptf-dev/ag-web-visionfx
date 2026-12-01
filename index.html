@@ -186,6 +186,47 @@ a{color:#fff;text-decoration:none}a:hover{color:#fff}
 .wafix span.i{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.25);display:grid;place-items:center}
 @media (max-width:900px){.c8,.c6,.c4,.c3{grid-column:span 6}.nav .links{display:none}}
 @media (max-width:560px){.c8,.c6,.c4,.c3{grid-column:span 12}.grid{grid-auto-rows:auto}.bub{min-height:150px}}
+/* mobile fit fixes (Android narrow screens) */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{max-width:100%;overflow-x:clip}
+img,svg,video{max-width:100%}
+.pill,.kb,.bub{box-sizing:border-box}
+.pill{max-width:100%}
+@media (max-width:560px){
+  .wrap{padding-left:16px!important;padding-right:16px!important}
+  #linket{padding:36px 14px 96px!important;gap:36px!important}
+  #goldea{padding:64px 0!important}
+  #goldea .wrap{grid-template-columns:minmax(0,1fr)!important}
+  #goldea .wrap>*{min-width:0}
+  #goldea .wrap [style*="repeat(3,1fr)"]>div{padding:12px 10px!important}
+  #goldea .wrap [style*="repeat(3,1fr)"]>div>div:first-child{font-size:16px!important}
+  #goldea .wrap [style*="repeat(3,1fr)"] .muted{font-size:10px!important;letter-spacing:.06em!important}
+  #goldea .wrap [style*="space-between"]{gap:10px;flex-wrap:wrap}
+  #goldea p.muted{font-size:16px!important}
+  #rreth{padding:72px 0 64px!important}
+  .bub{padding:24px;border-radius:36px}
+  .bub h3{overflow-wrap:anywhere}
+  .bub.gold .pill{white-space:normal!important;text-align:center;height:auto!important;min-height:50px;padding:12px 18px!important;font-size:14px!important;line-height:1.25}
+  #goldea .wrap>div:last-child>div:first-child{inset:-8px!important}
+  .nums{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;margin-top:44px!important}
+  .nums div{padding:16px 14px!important;border-radius:20px!important;min-width:0}
+  .nums b{font-size:30px!important}
+  .nums span{font-size:11px!important;letter-spacing:.04em!important;overflow-wrap:anywhere}
+  .orbs{gap:30px 10px!important;flex-wrap:nowrap!important;justify-content:space-between!important;max-width:320px;margin:0 auto;width:100%}
+  .orb{width:64px!important;height:64px!important;flex:0 0 64px}
+  .bub .ic{flex-shrink:0}
+  .orb svg{width:26px;height:26px}
+  .orb span{font-size:11px;bottom:-22px}
+  .bub[style*="flex-direction: row"]{justify-content:flex-start!important;min-height:0!important;padding:18px 20px!important}
+}
+@media (max-width:360px){
+  .nav .pill{padding:0 10px!important;font-size:12px!important}
+  .nav .wrap>a:first-child{font-size:15px!important}
+  .bub{padding:20px;border-radius:30px}
+  .bub.gold h3{font-size:30px!important}
+  #goldea h2{font-size:30px!important}
+  .kb{padding:0 14px;font-size:13px}
+}
 </style>
 </head>
 <body style="margin:0;background:#0A0D14">
