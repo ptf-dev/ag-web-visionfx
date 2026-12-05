@@ -35,6 +35,7 @@
   .bub.green{order:7}
   .bub.c3{order:8}
   .bub.tradin{order:9}
+  .bub.panel{order:3}
   .bub.r2{order:2}
   .bub .ic{width:50px;height:50px}
   h1{font-size:30px!important}
@@ -52,6 +53,8 @@
 .np-blue{background:linear-gradient(180deg,rgba(190,215,255,.26),rgba(91,141,239,.14));border-color:rgba(91,141,239,.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 0 22px -6px rgba(91,141,239,.7)}
 .np-purple{background:linear-gradient(180deg,rgba(225,200,255,.26),rgba(155,92,255,.14));border-color:rgba(155,92,255,.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 0 22px -6px rgba(155,92,255,.7)}
 .np-teal{background:linear-gradient(180deg,rgba(190,255,245,.26),rgba(20,184,166,.14));border-color:rgba(20,184,166,.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 0 22px -6px rgba(20,184,166,.7)}
+.np-panel{background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,.06));border-color:rgba(255,255,255,.45);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 0 22px -8px rgba(255,255,255,.5)}
+.np-panel svg{margin-right:7px}
 .np-rose{background:linear-gradient(180deg,rgba(255,200,220,.26),rgba(244,63,94,.14));border-color:rgba(244,63,94,.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 0 22px -6px rgba(244,63,94,.7)}
 .burger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(232,194,98,.5);background:rgba(232,194,98,.1);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
 .burger span{display:block;width:18px;height:2px;border-radius:2px;background:#E8C76A;transition:transform .25s,opacity .25s}
@@ -243,6 +246,7 @@ img,svg,video{max-width:100%}
         <a class="np np-purple" href="#robotet">Robotët</a>
         <a class="np np-teal" href="#linket">Brokerat</a>
         <a class="np np-rose" href="#rreth">Kush jam</a>
+        <a class="np np-panel" href="https://app.anduelgega.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Hyr në panel</a>
       </nav>
       <div style="display:flex;align-items:center;gap:10px">
         <a class="pill pill-g" href="#goldea" style="height: 44px; padding: 0 20px; font-size: 15px">Gold EA · €444</a>
@@ -250,6 +254,7 @@ img,svg,video{max-width:100%}
       </div>
     </div>
     <nav id="mmenu" class="mmenu" aria-label="Menu" hidden>
+      <a class="np np-panel" href="https://app.anduelgega.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Hyr në panel</a>
       <a class="np np-gold" href="#goldea">Gold EA</a>
       <a class="np np-blue" href="#linket">Kursi falas</a>
       <a class="np np-purple" href="#robotet">Robotët</a>
@@ -318,6 +323,13 @@ img,svg,video{max-width:100%}
         <span class="tag">Prop firm</span>
         <h3>XPIPS — llogari falas</h3>
         <p>Tregton me kapitalin e firmës. Merr account falas — paguan vetëm nëse e kalon fazën.</p>
+      </a>
+
+      <!-- PANELI (app.anduelgega.com) -->
+      <a class="bub c12 panel d4" href="https://app.anduelgega.com" style="flex-direction: row; align-items: center; gap: 18px; padding: 22px 28px; min-height: 0; grid-row: span 1">
+        <div class="ic" aria-hidden="true" style="margin: 0; width: 54px; height: 54px; flex: none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></div>
+        <div style="flex: 1; min-width: 0"><h3 style="font-size: 20px">Hyr në panel</h3><p style="font-size: 14px">Je klient? Lidh llogarinë MT5, ndize robotin dhe ndiq çdo tregtim nga telefoni.</p></div>
+        <span class="go" style="flex: none; margin: 0">Hyr →</span>
       </a>
 
       <!-- WHATSAPP STAFF -->
