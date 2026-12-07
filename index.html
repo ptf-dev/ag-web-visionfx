@@ -20,15 +20,10 @@
   #linket .orbs{order:2}
   #linket .grid{order:1;gap:14px}
   .grid .bub{min-height:140px}
-  .bub.gold{order:1;min-height:260px}
-  .bub.gold img{position:static!important;width:100%!important;transform:none!important;margin:0 0 6px}
-  .bub.gold p{max-width:100%!important}
-  .bub.gold h3{font-size:34px!important}
   .nav .links{display:none!important}
   .nav .wrap{height:64px!important}
   .nav .pill{height:40px!important;padding:0 14px!important;font-size:13px!important;flex:0 0 auto;width:auto!important}
   .nav .wrap>a:first-child{white-space:nowrap;font-size:17px!important}
-  .bub.gold .muted{display:block;width:100%}
   .orb{width:72px;height:72px}
   .orbs{gap:14px}
   .bub.blue{order:6}
@@ -44,7 +39,6 @@
   #goldea h2{font-size:34px!important}
   #rreth h2{font-size:28px!important}
   .pill{width:100%}
-  .wafix{right:16px;bottom:16px;height:56px;padding:0 18px 0 8px;font-size:14px}
 }
 [hidden]{display:none!important}
 .np{display:inline-flex;align-items:center;height:40px;padding:0 18px;border-radius:999px;font-size:14px;font-weight:700;color:#fff!important;text-shadow:none!important;border:1px solid;backdrop-filter:blur(10px);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 10px 24px -12px rgba(0,0,0,.8);transition:transform .25s,box-shadow .25s,filter .25s}
@@ -187,6 +181,8 @@ a{color:#fff;text-decoration:none}a:hover{color:#fff}
 .wafix{position:fixed;right:28px;bottom:28px;z-index:50;display:flex;align-items:center;gap:12px;height:60px;padding:0 22px 0 10px;border-radius:999px;background:linear-gradient(180deg,#2EE37A,#1DB954);color:#06230f;font-weight:800;font-size:15px;box-shadow:0 18px 40px -10px rgba(29,185,84,.7),0 1px 0 rgba(255,255,255,.4) inset;animation:pulse 2.4s infinite;transition:transform .25s}
 .wafix:hover{transform:translateY(-3px) scale(1.03);color:#06230f}
 .wafix span.i{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.25);display:grid;place-items:center}
+/* phones: a small round WhatsApp button that doesn't cover the page (after the base rules so it wins) */
+@media (max-width:560px){.wafix{right:14px;bottom:14px;width:54px;height:54px;padding:0;gap:0;justify-content:center;font-size:0}.wafix span.i{background:none}}
 @media (max-width:900px){.c8,.c6,.c4,.c3{grid-column:span 6}.nav .links{display:none}}
 @media (max-width:560px){.c8,.c6,.c4,.c3{grid-column:span 12}.grid{grid-auto-rows:auto}.bub{min-height:150px}}
 /* mobile fit fixes (Android narrow screens) */
@@ -274,8 +270,105 @@ img,svg,video{max-width:100%}
     </div></div>
   </section>
 
+  <!-- GOLD EA: everything about the robots in one place, right after the banner -->
+  <section id="goldea" style="background: linear-gradient(180deg, #0B0A08, #141008 55%, #0A0D14); border-top: 1px solid rgba(232,194,98,.25); border-bottom: 1px solid rgba(255,255,255,.06); padding: 100px 0">
+    <div class="wrap" style="display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center">
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #E8C76A">Gold EA</span>
+        <h2 style="margin: 0; font-size: 52px; line-height: 1; letter-spacing: -.03em; font-weight: 900">Roboti që tregton <span style="color: #E8C76A">floririn</span> për ty.</h2>
+        <p class="muted" style="margin: 0; font-size: 18px">E ndez në MT5 dhe ai punon vetë, ditë e natë, pa emocione. Ti hap telefonin dhe shikon sa ka bërë. Kaq.</p>
+        <div style="display: flex; gap: 36px; flex-wrap: wrap; padding: 6px 0">
+          <div><div style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: #4ADE80; box-shadow: 0 0 12px #4ADE80"></span><b id="ea-accounts" style="font-size: 36px; font-weight: 900; letter-spacing: -.02em; line-height: 1">1,347</b></div><div class="muted" style="font-size: 14px; margin-top: 8px">llogari MT5 përdorin Gold EA</div></div>
+          <div id="ea-profit-box" style="display: none"><b id="ea-profit" style="display: block; font-size: 36px; font-weight: 900; letter-spacing: -.02em; line-height: 1; color: #E8C76A"></b><div class="muted" style="font-size: 14px; margin-top: 8px">fitimi i klientëve nga tregtimet e mbyllura</div></div>
+        </div>
+        <div style="display: grid; gap: 10px; font-size: 16px">
+          <div style="display: flex; gap: 12px"><span style="color: #E8C76A; font-weight: 800">✓</span><span>Licencë për gjithë jetën — paguan njëherë, s'ka abonim</span></div>
+          <div style="display: flex; gap: 12px"><span style="color: #E8C76A; font-weight: 800">✓</span><span>Dashboard në telefon: çdo trade, fitimi i ditës, njoftime</span></div>
+          <div style="display: flex; gap: 12px"><span style="color: #E8C76A; font-weight: 800">✓</span><span>Instalim 10 minuta me video, stafi të ndihmon në shqip</span></div>
+          <div style="display: flex; gap: 12px"><span style="color: #E8C76A; font-weight: 800">✓</span><span>Update-et falas, gjithmonë</span></div>
+        </div>
+        <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap">
+          <a class="pill pill-g" href="https://app.anduelgega.com/#/bli/starter/vision">Merre Gold EA · €444</a>
+          <a class="pill pill-o" href="#robotet">Shiko robotët dhe paketat</a>
+        </div>
+        <div class="muted" style="font-size: 13px">Kartë · Kripto · Bankë · licenca del vetë në panel</div>
+      </div>
+      <div style="position: relative">
+        <div style="position: absolute; inset: -30px; background: radial-gradient(circle, rgba(232,194,98,.3), rgba(232,194,98,0) 65%); filter: blur(12px)"></div>
+        <div style="position: relative; border-radius: 28px; overflow: hidden; border: 1px solid rgba(232,194,98,.4); box-shadow: 0 50px 100px -40px rgba(0,0,0,.9); background: #0b0a08">
+          <div style="display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid rgba(255,255,255,.08)"><span style="font-weight: 800; font-size: 14px">Llogari reale · maj – tetor 2026</span><span style="font-size: 12px; color: #4ADE80; font-weight: 700">● LIVE</span></div>
+          <img src="images/gold-ea-6-muaj.jpg" alt="Historiku MT5 i Gold EA" style="width: 100%; display: block">
+          <div style="display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid rgba(255,255,255,.08)">
+            <div style="padding: 14px 18px; border-right: 1px solid rgba(255,255,255,.08)"><div style="font-size: 20px; font-weight: 800; color: #4ADE80">+$111,103</div><div class="muted" style="font-size: 11px; letter-spacing: .1em; text-transform: uppercase">Fitim</div></div>
+            <div style="padding: 14px 18px; border-right: 1px solid rgba(255,255,255,.08)"><div style="font-size: 20px; font-weight: 800">$50,000</div><div class="muted" style="font-size: 11px; letter-spacing: .1em; text-transform: uppercase">Tërhequr</div></div>
+            <div style="padding: 14px 18px"><div style="font-size: 20px; font-weight: 800; color: #E8C76A">$209,639</div><div class="muted" style="font-size: 11px; letter-spacing: .1em; text-transform: uppercase">Bilanci</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap" id="robotet" style="margin-top: 96px; scroll-margin-top: 90px">
+    <div style="max-width:720px;margin-bottom:36px">
+      <span style="font-size: 13px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #E8C76A">Zgjidh robotin tënd</span>
+      <h2 style="margin: 12px 0 10px; font-size: 38px; line-height: 1.02; letter-spacing: -.03em; font-weight: 900">Dy robotë për floririn. Një pagesë, i ke përgjithmonë.</h2>
+      <p class="muted" style="margin:0;font-size:17px">Gold EA Vision është roboti im kryesor. Vision Pro është i njëjti sistem, por orarin e cakton deri në minutë. Paguan në panel dhe licenca të aktivizohet menjëherë, pa pritur stafin.</p>
+    </div>
+    <div class="eas" style="display:grid;grid-template-columns:repeat(2,1fr);gap:18px">
+      <a class="card ea ea-main" href="https://app.anduelgega.com/#/bli/starter/vision" style="padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px">
+          <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-weight:800;font-size:22px">Gold EA Vision</span><span style="font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#1F1605;background:linear-gradient(180deg,#FFF0B8,#E2AE3C);padding:4px 9px;border-radius:999px">M5</span></div>
+          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;color:#E8C76A">€444</div>
+          <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
+          <p class="muted" style="margin:0;font-size:15px;flex:1">Roboti im kryesor. M5, 0.03 lot, recovery 15×. Range-i 07:00–10:00 me orë të plota; lotin dhe orarin mund t’i ndryshosh.</p>
+          <span class="pill pill-g pk-buy">Blije</span>
+        </a>
+      <a class="card ea" href="https://app.anduelgega.com/#/bli/starter/vision-pro" style="padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px">
+          <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-weight:800;font-size:22px">Gold EA Vision Pro</span><span style="font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#E8C76A;border:1px solid rgba(232,194,98,.45);padding:4px 9px;border-radius:999px">M5</span></div>
+          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1">€444</div>
+          <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
+          <p class="muted" style="margin:0;font-size:15px;flex:1">Si Gold EA Vision (0.03 lot, recovery 15×), por orarin e range-it e cakton deri në minutë. Mund të punojë bashkë me Vision-in në të njëjtën llogari.</p>
+          <span class="pill pill-g pk-buy">Blije</span>
+        </a>
+    </div>
+
+    <div style="display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:56px 0 18px;flex-wrap:wrap">
+      <h3 style="margin:0;font-size:26px;letter-spacing:-.02em;font-weight:900">Paketat</h3>
+      <span class="muted" style="font-size:13px">Për më shumë llogari MT5</span>
+    </div>
+    <div class="pkgs" style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px">
+      <a class="pkg card" href="https://app.anduelgega.com/#/bli/starter" style="position:relative;padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px">
+          <div style="font-weight:800;font-size:16px;color:rgba(255,255,255,.8)">Starter</div>
+          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;">€444</div>
+          <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
+          <div style="height:1px;background:rgba(255,255,255,.1);margin:8px 0"></div>
+          <div style="font-weight:700">1 robot, e zgjedh ti: Vision ose Vision Pro</div>
+          <div class="muted" style="font-size:14px;flex:1">1 licencë: 1 llogari MT5</div>
+          <span class="pill pill-g pk-buy">Blije</span>
+        </a>
+      <a class="pkg card gold" href="https://app.anduelgega.com/#/bli/pro" style="position:relative;padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px"><span style="position:absolute;top:-13px;left:24px;padding:5px 12px;border-radius:999px;background:linear-gradient(180deg,#FFF0B8,#E2AE3C);color:#1F1605;font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase">Më e zgjedhura</span>
+          <div style="font-weight:800;font-size:16px;color:rgba(255,255,255,.8)">Pro</div>
+          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;color:#E8C76A">€888</div>
+          <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
+          <div style="height:1px;background:rgba(255,255,255,.1);margin:8px 0"></div>
+          <div style="font-weight:700">Të dy robotët</div>
+          <div class="muted" style="font-size:14px;flex:1">4 licenca: 4 llogari MT5</div>
+          <span class="pill pill-g pk-buy">Blije</span>
+        </a>
+      <a class="pkg card" href="https://app.anduelgega.com/#/bli/elite" style="position:relative;padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px">
+          <div style="font-weight:800;font-size:16px;color:rgba(255,255,255,.8)">Elite</div>
+          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;">€1,111</div>
+          <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
+          <div style="height:1px;background:rgba(255,255,255,.1);margin:8px 0"></div>
+          <div style="font-weight:700">Të dy robotët</div>
+          <div class="muted" style="font-size:14px;flex:1">8 licenca: 8 llogari MT5</div>
+          <span class="pill pill-g pk-buy">Blije</span>
+        </a>
+    </div>
+    <p class="muted" style="margin:16px 0 0;font-size:13px">Një licencë është një llogari MT5 me një robot: Vision dhe Vision Pro në të njëjtën llogari zënë 2 licenca. Paguan me kartë ose kripto në panel dhe licenca të del aty menjëherë.</p>
+    <p class="muted" style="margin:16px 0 0;font-size:12px">Të dy robotët punojnë në XAUUSD në MT5, me llogari hedging. Rezultatet e mëparshme nuk garantojnë ato të ardhshme; tregtimi i automatizuar mund të sjellë humbje.</p>
+    </div>
+  </section>
+
   <!-- BUBBLES -->
-  <section id="linket" class="wrap" style="padding: 56px 32px 110px; display: flex; flex-direction: column; gap: 56px">
+  <section id="linket" class="wrap" style="padding: 80px 32px 110px; display: flex; flex-direction: column; gap: 56px">
 
     <!-- social orbs -->
     <div class="orbs" aria-label="Rrjetet sociale">
@@ -286,19 +379,8 @@ img,svg,video{max-width:100%}
     </div>
 
     <div class="grid">
-      <!-- GOLD EA -->
-      <a class="bub gold c8 r3" href="#goldea">
-        <div class="ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1A1407" stroke-width="2.4"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
-        <img src="images/gold-ea-6-muaj.jpg" alt="" aria-hidden="true" style="position: absolute; right: 30px; top: 50%; width: 42%; transform: translateY(-50%) perspective(1200px) rotateY(-12deg); transform-origin: right center; border-radius: 18px; border: 1px solid rgba(255,236,170,.55); box-shadow: 0 50px 90px -30px rgba(0,0,0,1), 0 0 50px -10px rgba(232,194,98,.45), inset 0 1px 0 rgba(255,255,255,.4)">
-        <span class="tag">Robotët e mi për floririn · Vision &amp; Vision Pro</span>
-        <h3 style="font-size: 44px; line-height: 1">Gold EA</h3>
-        <p style="max-width: 50%; font-size: 16px">Tregton floririn vetë në MT5, 24/5. Ti e ndjek nga telefoni.</p>
-        <div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span style="font-size: 40px; font-weight: 900; letter-spacing: -.03em; background: linear-gradient(180deg, #FFF3CC, #E8C76A 60%, #B8862E); -webkit-background-clip: text; background-clip: text; color: transparent">+$111,103</span><span class="muted" style="font-size: 14px">fitim në 6 muaj, llogari reale</span></div>
-        <span class="pill pill-g" style="height: 50px; padding: 0 22px; font-size: 15px">Blije këtu · €444 · paguan njëherë →</span>
-      </a>
-
       <!-- KURSI -->
-      <div class="bub blue c4 r3 d1 kurs">
+      <div class="bub blue c12 d1 kurs" style="grid-row: span 2">
         <div class="ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div>
         <span class="tag">Falas · 16 mësime</span>
         <h3>Kursi i tradingut në shqip</h3>
@@ -355,107 +437,6 @@ img,svg,video{max-width:100%}
         <div><h3 style="font-size: 17px">Tradin</h3><p style="font-size: 13px">Broker alternativ, i testuar nga robotët tanë</p></div>
       </a>
     </div>
-  </section>
-
-  <!-- GOLD EA -->
-  <section id="goldea" style="background: linear-gradient(180deg, #0B0A08, #141008 55%, #0A0D14); border-top: 1px solid rgba(232,194,98,.25); border-bottom: 1px solid rgba(255,255,255,.06); padding: 100px 0">
-    <div class="wrap" style="display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center">
-      <div style="display: flex; flex-direction: column; gap: 20px">
-        <span style="font-size: 13px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #E8C76A">Gold EA</span>
-        <h2 style="margin: 0; font-size: 52px; line-height: 1; letter-spacing: -.03em; font-weight: 900">Roboti që tregton <span style="color: #E8C76A">floririn</span> për ty.</h2>
-        <p class="muted" style="margin: 0; font-size: 18px">E ndez në MT5 dhe ai punon vetë, ditë e natë, pa emocione. Ti hap telefonin dhe shikon sa ka bërë. Kaq.</p>
-        <div style="display: flex; gap: 36px; flex-wrap: wrap; padding: 6px 0">
-          <div><div style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: #4ADE80; box-shadow: 0 0 12px #4ADE80"></span><b id="ea-accounts" style="font-size: 36px; font-weight: 900; letter-spacing: -.02em; line-height: 1">1,347</b></div><div class="muted" style="font-size: 14px; margin-top: 8px">llogari MT5 përdorin Gold EA</div></div>
-          <div id="ea-profit-box" style="display: none"><b id="ea-profit" style="display: block; font-size: 36px; font-weight: 900; letter-spacing: -.02em; line-height: 1; color: #E8C76A"></b><div class="muted" style="font-size: 14px; margin-top: 8px">fitimi i klientëve nga tregtimet e mbyllura</div></div>
-        </div>
-        <div style="display: grid; gap: 10px; font-size: 16px">
-          <div style="display: flex; gap: 12px"><span style="color: #E8C76A; font-weight: 800">✓</span><span>Licencë për gjithë jetën — paguan njëherë, s'ka abonim</span></div>
-          <div style="display: flex; gap: 12px"><span style="color: #E8C76A; font-weight: 800">✓</span><span>Dashboard në telefon: çdo trade, fitimi i ditës, njoftime</span></div>
-          <div style="display: flex; gap: 12px"><span style="color: #E8C76A; font-weight: 800">✓</span><span>Instalim 10 minuta me video, stafi të ndihmon në shqip</span></div>
-          <div style="display: flex; gap: 12px"><span style="color: #E8C76A; font-weight: 800">✓</span><span>Update-et falas, gjithmonë</span></div>
-        </div>
-        <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap">
-          <a class="pill pill-g" href="https://app.anduelgega.com/#/bli/starter/vision">Merre Gold EA · €444</a>
-          <a class="pill pill-o" href="#robotet">Shiko të dy robotët</a>
-        </div>
-        <div class="muted" style="font-size: 13px">Kartë · Kripto · Bankë · licenca del vetë në panel</div>
-      </div>
-      <div style="position: relative">
-        <div style="position: absolute; inset: -30px; background: radial-gradient(circle, rgba(232,194,98,.3), rgba(232,194,98,0) 65%); filter: blur(12px)"></div>
-        <div style="position: relative; border-radius: 28px; overflow: hidden; border: 1px solid rgba(232,194,98,.4); box-shadow: 0 50px 100px -40px rgba(0,0,0,.9); background: #0b0a08">
-          <div style="display: flex; align-items: center; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid rgba(255,255,255,.08)"><span style="font-weight: 800; font-size: 14px">Llogari reale · maj – tetor 2026</span><span style="font-size: 12px; color: #4ADE80; font-weight: 700">● LIVE</span></div>
-          <img src="images/gold-ea-6-muaj.jpg" alt="Historiku MT5 i Gold EA" style="width: 100%; display: block">
-          <div style="display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid rgba(255,255,255,.08)">
-            <div style="padding: 14px 18px; border-right: 1px solid rgba(255,255,255,.08)"><div style="font-size: 20px; font-weight: 800; color: #4ADE80">+$111,103</div><div class="muted" style="font-size: 11px; letter-spacing: .1em; text-transform: uppercase">Fitim</div></div>
-            <div style="padding: 14px 18px; border-right: 1px solid rgba(255,255,255,.08)"><div style="font-size: 20px; font-weight: 800">$50,000</div><div class="muted" style="font-size: 11px; letter-spacing: .1em; text-transform: uppercase">Tërhequr</div></div>
-            <div style="padding: 14px 18px"><div style="font-size: 20px; font-weight: 800; color: #E8C76A">$209,639</div><div class="muted" style="font-size: 11px; letter-spacing: .1em; text-transform: uppercase">Bilanci</div></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ROBOTET -->
-  <section id="robotet" class="wrap" style="padding: 100px 32px 20px">
-    <div style="max-width:720px;margin-bottom:36px">
-      <span style="font-size: 13px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #E8C76A">Zgjidh robotin tënd</span>
-      <h2 style="margin: 12px 0 10px; font-size: 46px; line-height: 1.02; letter-spacing: -.03em; font-weight: 900">Dy robotë për floririn. Një pagesë, i ke përgjithmonë.</h2>
-      <p class="muted" style="margin:0;font-size:17px">Gold EA Vision është roboti im kryesor. Vision Pro është i njëjti sistem, por orarin e cakton deri në minutë. Paguan në panel dhe licenca të aktivizohet menjëherë, pa pritur stafin.</p>
-    </div>
-    <div class="eas" style="display:grid;grid-template-columns:repeat(2,1fr);gap:18px">
-      <a class="card ea ea-main" href="https://app.anduelgega.com/#/bli/starter/vision" style="padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px">
-          <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-weight:800;font-size:22px">Gold EA Vision</span><span style="font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#1F1605;background:linear-gradient(180deg,#FFF0B8,#E2AE3C);padding:4px 9px;border-radius:999px">M5</span></div>
-          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;color:#E8C76A">€444</div>
-          <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
-          <p class="muted" style="margin:0;font-size:15px;flex:1">Roboti im kryesor. M5, 0.03 lot, recovery 15×. Range-i 07:00–10:00 me orë të plota; lotin dhe orarin mund t’i ndryshosh.</p>
-          <div style="font-size:14px"><span style="color:#4ADE80;font-weight:800">+$111,103 në 6 muaj</span> <span class="muted">llogari reale</span></div>
-          <span class="pill pill-g pk-buy">Blije · €444</span>
-        </a>
-      <a class="card ea" href="https://app.anduelgega.com/#/bli/starter/vision-pro" style="padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px">
-          <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-weight:800;font-size:22px">Gold EA Vision Pro</span><span style="font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#E8C76A;border:1px solid rgba(232,194,98,.45);padding:4px 9px;border-radius:999px">M5</span></div>
-          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1">€444</div>
-          <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
-          <p class="muted" style="margin:0;font-size:15px;flex:1">Si Gold EA Vision (0.03 lot, recovery 15×), por orarin e range-it e cakton deri në minutë. Mund të punojë bashkë me Vision-in në të njëjtën llogari.</p>
-          <div style="font-size:14px" class="muted">I njëjti sistem si Vision, me orar më të saktë</div>
-          <span class="pill pill-g pk-buy">Blije · €444</span>
-        </a>
-    </div>
-
-    <div style="display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:56px 0 18px;flex-wrap:wrap">
-      <h3 style="margin:0;font-size:26px;letter-spacing:-.02em;font-weight:900">Paketat</h3>
-      <span class="muted" style="font-size:13px">Për më shumë llogari MT5</span>
-    </div>
-    <div class="pkgs" style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px">
-      <a class="pkg card" href="https://app.anduelgega.com/#/bli/starter" style="position:relative;padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px">
-          <div style="font-weight:800;font-size:16px;color:rgba(255,255,255,.8)">Starter</div>
-          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;">€444</div>
-          <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
-          <div style="height:1px;background:rgba(255,255,255,.1);margin:8px 0"></div>
-          <div style="font-weight:700">1 robot, e zgjedh ti: Vision ose Vision Pro</div>
-          <div class="muted" style="font-size:14px;flex:1">1 licencë: 1 llogari MT5</div>
-          <span class="pill pill-g pk-buy">Blije · €444</span>
-        </a>
-      <a class="pkg card gold" href="https://app.anduelgega.com/#/bli/pro" style="position:relative;padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px"><span style="position:absolute;top:-13px;left:24px;padding:5px 12px;border-radius:999px;background:linear-gradient(180deg,#FFF0B8,#E2AE3C);color:#1F1605;font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase">Më e zgjedhura</span>
-          <div style="font-weight:800;font-size:16px;color:rgba(255,255,255,.8)">Golden Pro</div>
-          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;color:#E8C76A">€888</div>
-          <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
-          <div style="height:1px;background:rgba(255,255,255,.1);margin:8px 0"></div>
-          <div style="font-weight:700">Të dy robotët</div>
-          <div class="muted" style="font-size:14px;flex:1">4 licenca: 4 llogari MT5</div>
-          <span class="pill pill-g pk-buy">Blije · €888</span>
-        </a>
-      <a class="pkg card" href="https://app.anduelgega.com/#/bli/elite" style="position:relative;padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px">
-          <div style="font-weight:800;font-size:16px;color:rgba(255,255,255,.8)">Goldea Elite</div>
-          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;">€1,111</div>
-          <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
-          <div style="height:1px;background:rgba(255,255,255,.1);margin:8px 0"></div>
-          <div style="font-weight:700">Të dy robotët</div>
-          <div class="muted" style="font-size:14px;flex:1">8 licenca: 8 llogari MT5</div>
-          <span class="pill pill-g pk-buy">Blije · €1,111</span>
-        </a>
-    </div>
-    <p class="muted" style="margin:16px 0 0;font-size:13px">Një licencë është një llogari MT5 me një robot: Vision dhe Vision Pro në të njëjtën llogari zënë 2 licenca. Paguan me kartë ose kripto në panel dhe licenca të del aty menjëherë.</p>
-    <p class="muted" style="margin:16px 0 0;font-size:12px">Të dy robotët punojnë në XAUUSD në MT5, me llogari hedging. Rezultatet e mëparshme nuk garantojnë ato të ardhshme; tregtimi i automatizuar mund të sjellë humbje.</p>
   </section>
 
   <!-- KUSH JAM -->
