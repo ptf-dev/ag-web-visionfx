@@ -364,6 +364,10 @@ img,svg,video{max-width:100%}
         <span style="font-size: 13px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #E8C76A">Gold EA</span>
         <h2 style="margin: 0; font-size: 52px; line-height: 1; letter-spacing: -.03em; font-weight: 900">Roboti që tregton <span style="color: #E8C76A">floririn</span> për ty.</h2>
         <p class="muted" style="margin: 0; font-size: 18px">E ndez në MT5 dhe ai punon vetë, ditë e natë, pa emocione. Ti hap telefonin dhe shikon sa ka bërë. Kaq.</p>
+        <div style="display: flex; gap: 36px; flex-wrap: wrap; padding: 6px 0">
+          <div><div style="display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: #4ADE80; box-shadow: 0 0 12px #4ADE80"></span><b id="ea-accounts" style="font-size: 36px; font-weight: 900; letter-spacing: -.02em; line-height: 1">1,347</b></div><div class="muted" style="font-size: 14px; margin-top: 8px">llogari MT5 përdorin Gold EA</div></div>
+          <div id="ea-profit-box" style="display: none"><b id="ea-profit" style="display: block; font-size: 36px; font-weight: 900; letter-spacing: -.02em; line-height: 1; color: #E8C76A"></b><div class="muted" style="font-size: 14px; margin-top: 8px">fitimi i klientëve nga tregtimet e mbyllura</div></div>
+        </div>
         <div style="display: grid; gap: 10px; font-size: 16px">
           <div style="display: flex; gap: 12px"><span style="color: #E8C76A; font-weight: 800">✓</span><span>Licencë për gjithë jetën — paguan njëherë, s'ka abonim</span></div>
           <div style="display: flex; gap: 12px"><span style="color: #E8C76A; font-weight: 800">✓</span><span>Dashboard në telefon: çdo trade, fitimi i ditës, njoftime</span></div>
@@ -515,6 +519,13 @@ img,svg,video{max-width:100%}
 (function(){var b=document.querySelector('.burger'),m=document.getElementById('mmenu');if(!b||!m)return;
 b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));m.hidden=o;});
 m.addEventListener('click',function(e){if(e.target.closest('a')){b.setAttribute('aria-expanded','false');m.hidden=true;}});})();
+// Gold EA counters from the customer app: accounts using the robot (1,347 on 7 Dec 2026 plus every licence sold since)
+// and the real net profit of the trades the robots report, shown only when it is above zero.
+(function(){if(!window.fetch)return;fetch('https://app.anduelgega.com/api/public/stats').then(function(r){return r.json();}).then(function(d){
+var f=function(n){return Number(n).toLocaleString('en-US');};
+if(d.accounts)document.getElementById('ea-accounts').textContent=f(d.accounts);
+if(d.profit>0){document.getElementById('ea-profit').textContent='$'+f(d.profit);document.getElementById('ea-profit-box').style.display='';}
+}).catch(function(){});})();
 </script>
 </body>
 </html>
