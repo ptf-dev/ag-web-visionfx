@@ -233,6 +233,7 @@ img,svg,video{max-width:100%}
 <body style="margin:0;background:#0A0D14">
 <div style="width: 100%; min-height: 100vh; box-sizing: border-box; font-family: Inter, system-ui, sans-serif; color: #fff; background: #0A0D14; background-image: radial-gradient(900px 500px at 50% -10%, rgba(232,194,98,.2), rgba(232,194,98,0) 60%), radial-gradient(600px 400px at 90% 40%, rgba(46,95,168,.18), rgba(46,95,168,0) 60%)">
 
+  <div id="promo" hidden style="background:linear-gradient(180deg,#FFF0B8,#E2AE3C);color:#1F1605;text-align:center;font-size:14px;line-height:1.45;padding:10px 16px"></div>
   <header class="nav" style="position: sticky; top: 0; z-index: 10; backdrop-filter: blur(18px); background: linear-gradient(180deg, rgba(28,22,10,.92), rgba(10,13,20,.86)); border-bottom: 1px solid rgba(201,162,74,.35); box-shadow: 0 10px 40px -10px rgba(0,0,0,.8)">
     <div class="wrap" style="display: flex; align-items: center; justify-content: space-between; height: 76px">
       <a href="/" style="font-weight: 800; font-size: 19px; letter-spacing: -.02em; color: #F6EBC8">Anduel Gega<span style="color: #D9B65A">.</span></a>
@@ -245,7 +246,7 @@ img,svg,video{max-width:100%}
         <a class="np np-panel" href="https://app.anduelgega.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Hyr në panel</a>
       </nav>
       <div style="display:flex;align-items:center;gap:10px">
-        <a class="pill pill-g" href="#goldea" style="height: 44px; padding: 0 20px; font-size: 15px">Gold EA · €444</a>
+        <a class="pill pill-g" href="#goldea" style="height: 44px; padding: 0 20px; font-size: 15px">Gold EA · <span data-plan="starter" data-price="444">€444</span></a>
         <button class="burger" type="button" aria-label="Hap menunë" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
       </div>
     </div>
@@ -288,7 +289,7 @@ img,svg,video{max-width:100%}
           <div style="display: flex; gap: 12px"><span style="color: #E8C76A; font-weight: 800">✓</span><span>Update-et falas, gjithmonë</span></div>
         </div>
         <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap">
-          <a class="pill pill-g" href="https://app.anduelgega.com/#/bli/starter/vision">Merre Gold EA · €444</a>
+          <a class="pill pill-g" href="https://app.anduelgega.com/#/bli/starter/vision">Merre Gold EA · <span data-plan="starter" data-price="444">€444</span></a>
           <a class="pill pill-o" href="#robotet">Shiko robotët dhe paketat</a>
         </div>
         <div class="muted" style="font-size: 13px">Kartë · Kripto · Bankë · licenca del vetë në panel</div>
@@ -315,14 +316,14 @@ img,svg,video{max-width:100%}
     <div class="eas" style="display:grid;grid-template-columns:repeat(2,1fr);gap:18px">
       <a class="card ea ea-main" href="https://app.anduelgega.com/#/bli/starter/vision" style="padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px">
           <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-weight:800;font-size:22px">Gold EA Vision</span><span style="font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#1F1605;background:linear-gradient(180deg,#FFF0B8,#E2AE3C);padding:4px 9px;border-radius:999px">M5</span></div>
-          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;color:#E8C76A">€444</div>
+          <div data-plan="starter" data-price="444" style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;color:#E8C76A">€444</div>
           <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
           <p class="muted" style="margin:0;font-size:15px;flex:1">Roboti im kryesor për floririn. Punon vetë në MT5 çdo ditë, pa emocione, dhe ti i ndjek tregtimet nga telefoni.</p>
           <span class="pill pill-g pk-buy">Blije</span>
         </a>
       <a class="card ea" href="https://app.anduelgega.com/#/bli/starter/vision-pro" style="padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px">
           <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-weight:800;font-size:22px">Gold EA Vision Pro</span><span style="font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#E8C76A;border:1px solid rgba(232,194,98,.45);padding:4px 9px;border-radius:999px">M5</span></div>
-          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1">€444</div>
+          <div data-plan="starter" data-price="444" style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1">€444</div>
           <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
           <p class="muted" style="margin:0;font-size:15px;flex:1">Versioni Pro i Vision-it, me orar pune më të saktë. Mund ta mbash bashkë me Vision-in në të njëjtën llogari.</p>
           <span class="pill pill-g pk-buy">Blije</span>
@@ -336,7 +337,7 @@ img,svg,video{max-width:100%}
     <div class="pkgs" style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px">
       <a class="pkg card" href="https://app.anduelgega.com/#/bli/starter" style="position:relative;padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px">
           <div style="font-weight:800;font-size:16px;color:rgba(255,255,255,.8)">Starter</div>
-          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;">€444</div>
+          <div data-plan="starter" data-price="444" style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;">€444</div>
           <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
           <div style="height:1px;background:rgba(255,255,255,.1);margin:8px 0"></div>
           <div style="font-weight:700">1 robot, e zgjedh ti: Vision ose Vision Pro</div>
@@ -345,7 +346,7 @@ img,svg,video{max-width:100%}
         </a>
       <a class="pkg card gold" href="https://app.anduelgega.com/#/bli/pro" style="position:relative;padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px"><span style="position:absolute;top:-13px;left:24px;padding:5px 12px;border-radius:999px;background:linear-gradient(180deg,#FFF0B8,#E2AE3C);color:#1F1605;font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase">Më e zgjedhura</span>
           <div style="font-weight:800;font-size:16px;color:rgba(255,255,255,.8)">Pro</div>
-          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;color:#E8C76A">€888</div>
+          <div data-plan="pro" data-price="888" style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;color:#E8C76A">€888</div>
           <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
           <div style="height:1px;background:rgba(255,255,255,.1);margin:8px 0"></div>
           <div style="font-weight:700">Të dy robotët</div>
@@ -354,7 +355,7 @@ img,svg,video{max-width:100%}
         </a>
       <a class="pkg card" href="https://app.anduelgega.com/#/bli/elite" style="position:relative;padding:28px 26px;display:flex;flex-direction:column;gap:10px;border-radius:30px">
           <div style="font-weight:800;font-size:16px;color:rgba(255,255,255,.8)">Elite</div>
-          <div style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;">€1,111</div>
+          <div data-plan="elite" data-price="1111" style="font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1;">€1,111</div>
           <div class="muted" style="font-size:13px">Një pagesë · licencë për gjithë jetën</div>
           <div style="height:1px;background:rgba(255,255,255,.1);margin:8px 0"></div>
           <div style="font-weight:700">Të dy robotët</div>
@@ -506,6 +507,18 @@ m.addEventListener('click',function(e){if(e.target.closest('a')){b.setAttribute(
 var f=function(n){return Number(n).toLocaleString('en-US');};
 if(d.accounts)document.getElementById('ea-accounts').textContent=f(d.accounts);
 if(d.profit>0){document.getElementById('ea-profit').textContent='$'+f(d.profit);document.getElementById('ea-profit-box').style.display='';}
+// The promotion (e.g. New Year -50%), only while the app says it is valid: a bar on top and the old price crossed
+// out on the cards. The code itself is applied by the app at checkout.
+var pr=d.promo;if(!pr||pr.kind!=='percent')return;
+var eur=function(n){n=Math.round(n*100)/100;return '\u20ac'+(n%1?n.toFixed(2):n.toLocaleString('en-US'));};
+[].forEach.call(document.querySelectorAll('[data-plan][data-price]'),function(el){
+  if(pr.plans.indexOf(el.getAttribute('data-plan'))<0)return;var p=Number(el.getAttribute('data-price'));
+  el.innerHTML='<s style="opacity:.5;font-size:'+(el.tagName==='SPAN'?'1em':'.45em')+';font-weight:700;margin-right:'+(el.tagName==='SPAN'?'4px':'10px')+';vertical-align:middle">'+eur(p)+'</s>'+eur(p*(1-pr.value/100));});
+var m=['janar','shkurt','mars','prill','maj','qershor','korrik','gusht','shtator','tetor','n\u00ebntor','dhjetor'],end='';
+if(pr.ends_at){var e=new Date(pr.ends_at),o={timeZone:'Europe/Tirane'};end=', deri m\u00eb '+e.toLocaleString('en-GB',Object.assign({day:'numeric'},o))+' '+m[Number(e.toLocaleString('en-GB',Object.assign({month:'numeric'},o)))-1];}
+var t=/^NEWYEAR/.test(pr.code)?'Oferta e Vitit t\u00eb Ri':'Ofert\u00eb speciale',b=document.getElementById('promo');
+b.innerHTML='<b>'+t+': \u2212'+pr.value+'%</b> p\u00ebr t\u00eb gjitha paketat Gold EA'+end+'. Kodi <b>'+pr.code.replace(/[^A-Z0-9_-]/gi,'')+'</b> aplikohet vet\u00eb n\u00eb pages\u00eb. <a href="https://app.anduelgega.com/#/bli" style="color:#1F1605;font-weight:800;text-decoration:underline;white-space:nowrap">Merre me \u2212'+pr.value+'%</a>';
+b.hidden=false;
 }).catch(function(){});})();
 </script>
 </body>
