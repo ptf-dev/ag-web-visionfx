@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Giveaway çdo të diel — Anduel Gega</title>
+<meta name="description" content="Regjistrohu një herë dhe je në çdo short të së dielës: llogari XPIPS deri në 50k, deri në 200 USDT dhe robot Gold EA falas.">
+<link rel="canonical" href="https://anduelgega.com/giveaway.html">
+<meta property="og:title" content="Giveaway çdo të diel — Anduel Gega">
+<meta property="og:description" content="Llogari XPIPS deri në 50k, deri në 200 USDT dhe robot Gold EA falas. Regjistrohu një herë, je në çdo short.">
+<meta property="og:image" content="https://anduelgega.com/images/og.jpg">
+<meta property="og:url" content="https://anduelgega.com/giveaway.html">
+<meta name="theme-color" content="#0A0D14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#0A0D14;color:#fff;font-family:Inter,system-ui,sans-serif;line-height:1.5}
+a{color:#fff;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.page{min-height:100vh;background:#0A0D14;background-image:radial-gradient(900px 520px at 30% -10%,rgba(232,194,98,.22),rgba(232,194,98,0) 60%),radial-gradient(640px 420px at 95% 30%,rgba(38,161,123,.14),rgba(38,161,123,0) 60%)}
+/* header, same as the home page */
+.nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(18px);background:linear-gradient(180deg,rgba(28,22,10,.92),rgba(10,13,20,.86));border-bottom:1px solid rgba(201,162,74,.35);box-shadow:0 10px 40px -10px rgba(0,0,0,.8)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{font-weight:800;font-size:19px;letter-spacing:-.02em;color:#F6EBC8!important}
+.brand span{color:#D9B65A}
+.links{display:flex;gap:10px}
+.np{display:inline-flex;align-items:center;height:40px;padding:0 18px;border-radius:999px;font-size:14px;font-weight:700;color:#fff!important;border:1px solid;backdrop-filter:blur(10px);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 10px 24px -12px rgba(0,0,0,.8);transition:transform .25s}
+.np:hover{transform:translateY(-2px)}
+.np-gold{background:linear-gradient(180deg,rgba(255,240,190,.28),rgba(232,194,98,.14));border-color:rgba(232,194,98,.6);color:#FFE9A8!important}
+.np-panel{background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,.06));border-color:rgba(255,255,255,.45)}
+.np-on{background:linear-gradient(180deg,#FFF0B8,#E2AE3C);border-color:#E8C76A;color:#1F1605!important}
+.burger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(232,194,98,.5);background:rgba(232,194,98,.1);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.burger span{display:block;width:18px;height:2px;border-radius:2px;background:#E8C76A;transition:transform .25s,opacity .25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mmenu{display:none}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:start;padding:64px 0 40px}
+h1{margin:0;font-size:68px;line-height:.98;letter-spacing:-.035em;font-weight:900}
+h1 em{font-style:normal;background:linear-gradient(180deg,#FFF3C9,#E8C76A 55%,#B88A2E);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin:18px 0 0;font-size:19px;color:rgba(255,255,255,.78);max-width:560px}
+.draw{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;padding:18px 22px;border-radius:22px;border:1px solid rgba(232,194,98,.35);background:linear-gradient(180deg,rgba(232,194,98,.1),rgba(232,194,98,.03))}
+.draw .when{font-size:15px;color:rgba(255,255,255,.75)}
+.draw .when b{display:block;color:#fff;font-size:17px}
+.draw .when b::first-letter{text-transform:uppercase}
+.btn.mob{display:none}
+.clock{display:flex;gap:8px}
+.clock div{min-width:62px;text-align:center;padding:8px 6px;border-radius:14px;background:rgba(10,13,20,.65);border:1px solid rgba(255,255,255,.1)}
+.clock b{display:block;font-size:26px;font-weight:900;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
+.clock span{font-size:11px;color:rgba(255,255,255,.55)}
+.count{font-size:14px;color:rgba(255,255,255,.65)}
+.count b{color:#E8C76A}
+
+/* prize tickets: the cut-out notches on both sides make each prize read as a ticket */
+.tickets{margin-top:30px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tk{position:relative;padding:16px 16px 14px;border-radius:16px;min-height:96px;display:flex;flex-direction:column;justify-content:space-between;
+  -webkit-mask:radial-gradient(circle 9px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 9px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat;
+          mask:radial-gradient(circle 9px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 9px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat}
+.tk small{font-size:11.5px;font-weight:700;color:rgba(31,22,5,.7)}
+.tk b{font-size:24px;font-weight:900;letter-spacing:-.03em;line-height:1}
+.tk.x{background:linear-gradient(160deg,#FFF3C9,#E8C76A 45%,#B98A2C);color:#1F1605}
+.tk.x.big{grid-column:span 2;grid-row:span 2;min-height:204px;padding:22px}
+.tk.x.big b{font-size:64px}
+.tk.x.big small{font-size:13px}
+.tk.u{background:linear-gradient(160deg,#C9F4E4,#26A17B 55%,#147155);color:#04241A}
+.tk.u small{color:rgba(4,36,26,.72)}
+.tk.r{background:linear-gradient(160deg,#F2F4F8,#AEB6C6 55%,#6B748A);color:#0F131C}
+.tk.r small{color:rgba(15,19,28,.7)}
+.tk.r b{font-size:19px}
+
+/* form card */
+.card{position:sticky;top:96px;padding:28px;border-radius:28px;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.025));border:1px solid rgba(255,255,255,.12);box-shadow:0 40px 80px -40px rgba(0,0,0,1),inset 0 1px 0 rgba(255,255,255,.15);backdrop-filter:blur(18px)}
+.card h2{margin:0 0 4px;font-size:26px;letter-spacing:-.02em}
+.card .sub{margin:0 0 18px;font-size:14px;color:rgba(255,255,255,.65)}
+label.f{display:block;margin-top:12px;font-size:13px;font-weight:700;color:rgba(255,255,255,.85)}
+input[type=text],input[type=email],input[type=tel]{display:block;width:100%;margin-top:6px;height:48px;padding:0 14px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:rgba(10,13,20,.7);color:#fff;font:inherit;font-size:16px;outline:none;transition:border-color .2s}
+input:focus{border-color:#E8C76A;box-shadow:0 0 0 3px rgba(232,194,98,.2)}
+.hint{display:block;margin-top:5px;font-size:12.5px;color:rgba(255,255,255,.55);font-weight:500}
+.hint a{color:#E8C76A;text-decoration:underline}
+.chk{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:14px;color:rgba(255,255,255,.85);cursor:pointer}
+.chk input{width:20px;height:20px;margin:1px 0 0;accent-color:#E8C76A;flex:none}
+.chk a{color:#E8C76A;text-decoration:underline}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:54px;margin-top:18px;border:0;border-radius:999px;cursor:pointer;font:inherit;font-size:16px;font-weight:800;color:#1F1605;background:linear-gradient(180deg,#FFF0B8,#E8C76A 55%,#C9A24A);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 14px 30px -12px rgba(232,194,98,.8);transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:disabled{filter:grayscale(.6);cursor:wait;transform:none}
+.btn.ghost{color:#fff;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.btn.wa{color:#fff;background:linear-gradient(180deg,#43E07C,#1DB954 55%,#128C46);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 14px 30px -12px rgba(29,185,84,.8)}
+.err{margin-top:12px;padding:10px 14px;border-radius:12px;background:rgba(244,63,94,.12);border:1px solid rgba(244,63,94,.45);color:#FFD5DD;font-size:14px}
+.refnote{margin:0 0 6px;padding:10px 14px;border-radius:12px;background:rgba(38,161,123,.12);border:1px solid rgba(38,161,123,.45);font-size:13.5px;color:#C9F4E4}
+.done .big{font-size:56px;font-weight:900;letter-spacing:-.03em;line-height:1;color:#E8C76A}
+.done .link{display:flex;gap:8px;margin-top:14px}
+.done .link input{margin:0;font-size:14px}
+.done .link button{flex:none;height:48px;padding:0 16px;border-radius:12px;border:1px solid rgba(232,194,98,.6);background:rgba(232,194,98,.12);color:#FFE9A8;font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+.won{margin-top:14px;padding:12px 14px;border-radius:12px;background:rgba(232,194,98,.14);border:1px solid rgba(232,194,98,.5);font-size:14px}
+
+/* how it works, winners, rules */
+section.blk{padding:56px 0;border-top:1px solid rgba(255,255,255,.07)}
+section.blk h2{margin:0 0 22px;font-size:34px;letter-spacing:-.025em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{padding:22px;border-radius:22px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;margin-bottom:14px;font-weight:900;color:#1F1605;background:linear-gradient(180deg,#FFF0B8,#C9A24A)}
+.step h3{margin:0 0 6px;font-size:19px}
+.step p{margin:0;font-size:15px;color:rgba(255,255,255,.7)}
+.wl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.w{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09)}
+.w b{font-size:15px}
+.w span{font-size:13.5px;color:rgba(255,255,255,.65);text-align:right}
+.rules{max-width:820px}
+.rules summary{cursor:pointer;font-size:17px;font-weight:800;color:#E8C76A;list-style-position:inside}
+.rules ol{margin:16px 0 0;padding-left:22px;color:rgba(255,255,255,.75);font-size:15px}
+.rules li{margin-bottom:8px}
+footer{border-top:1px solid rgba(255,255,255,.08);padding:28px 0 40px;font-size:13.5px;color:rgba(255,255,255,.55)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:rgba(255,255,255,.7)}
+.hide{display:none!important}
+:focus-visible{outline:2px solid #E8C76A;outline-offset:2px}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;gap:32px;padding-top:40px}
+  .card{position:static;scroll-margin-top:80px}
+  .btn.mob{display:flex}
+  h1{font-size:52px}
+  .wl{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .links{display:none}
+  .burger{display:flex}
+  .mmenu:not([hidden]){display:flex;flex-direction:column;gap:10px;padding:12px 16px 18px;border-top:1px solid rgba(255,255,255,.08)}
+  .mmenu .np{height:48px;justify-content:center;font-size:15px}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .nav .wrap{height:64px}
+  h1{font-size:42px}
+  .lead{font-size:17px}
+  .tickets{grid-template-columns:1fr 1fr}
+  .tk.x.big{min-height:150px}
+  .tk.x.big b{font-size:48px}
+  .clock div{min-width:56px}
+  .clock b{font-size:22px}
+  .steps,.wl{grid-template-columns:1fr}
+  .card{padding:22px;border-radius:24px}
+  section.blk h2{font-size:28px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="/">Anduel Gega<span>.</span></a>
+      <nav class="links" aria-label="Menu">
+        <a class="np np-gold" href="/#goldea">Gold EA</a>
+        <a class="np np-on" href="giveaway.html" aria-current="page">Giveaway</a>
+        <a class="np np-panel" href="https://app.anduelgega.com">Hyr në panel</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Hap menunë" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
+    </div>
+    <nav id="mmenu" class="mmenu" aria-label="Menu" hidden>
+      <a class="np np-gold" href="/#goldea">Gold EA</a>
+      <a class="np np-on" href="giveaway.html" aria-current="page">Giveaway</a>
+      <a class="np np-panel" href="https://app.anduelgega.com">Hyr në panel</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <div>
+        <h1>Giveaway<br><em>çdo të diel</em></h1>
+        <p class="lead" id="lead">Regjistrohu një herë dhe je në çdo short. Çdo javë dalin 9 fitues: llogari XPIPS deri në 50k, deri në 200 USDT dhe robot Gold EA falas.</p>
+
+        <div class="draw" aria-live="polite">
+          <div class="when">Shorti i radhës<b id="when">e diel, ora 20:00</b></div>
+          <div class="clock" id="clock" aria-label="Koha deri në short">
+            <div><b id="cd">–</b><span>ditë</span></div><div><b id="ch">–</b><span>orë</span></div><div><b id="cm">–</b><span>min</span></div><div><b id="cs">–</b><span>sek</span></div>
+          </div>
+          <div class="count" id="count"></div>
+        </div>
+        <a class="btn mob" href="#card">Regjistrohu falas</a>
+
+        <div class="tickets" id="tickets" aria-label="Çmimet e çdo jave">
+          <div class="tk x big"><small>Llogari XPIPS Instant</small><b>50k</b></div>
+          <div class="tk x"><small>XPIPS Instant</small><b>25k</b></div>
+          <div class="tk x"><small>XPIPS Instant</small><b>10k</b></div>
+          <div class="tk x"><small>XPIPS Instant</small><b>5k</b></div>
+          <div class="tk u"><small>USDT</small><b>200</b></div>
+          <div class="tk u"><small>USDT</small><b>150</b></div>
+          <div class="tk u"><small>USDT</small><b>100</b></div>
+          <div class="tk u"><small>USDT</small><b>50</b></div>
+          <div class="tk r"><small>Falas</small><b>Robot Gold EA</b></div>
+        </div>
+      </div>
+
+      <aside class="card" id="card">
+        <form id="f" novalidate>
+          <h2>Hyr në giveaway</h2>
+          <p class="sub">Falas. Regjistrohesh një herë dhe je në çdo short të së dielës.</p>
+          <p class="refnote hide" id="refnote">Të ftoi një shok: kur regjistrohesh, ai merr një shans më shumë.</p>
+          <label class="f" for="name">Emri dhe mbiemri</label>
+          <input type="text" id="name" name="name" autocomplete="name" required maxlength="60" placeholder="P.sh. Arben Hoxha">
+          <label class="f" for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required maxlength="120" placeholder="emri@gmail.com">
+          <label class="f" for="phone">WhatsApp<span class="hint">Këtu të shkruajmë nëse fiton.</span></label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" required maxlength="24" placeholder="+355 69 123 4567">
+          <label class="f" for="instagram">Instagram</label>
+          <input type="text" id="instagram" name="instagram" autocomplete="off" autocapitalize="off" required maxlength="80" placeholder="@username">
+          <label class="f" for="tt">Numri i llogarisë MT5 te Traders Trust<span class="hint">Nuk ke llogari? <a href="https://www.traderstrust.com" target="_blank" rel="noopener">Hape këtu</a>, pastaj shkruaj numrin.</span></label>
+          <input type="text" id="tt" name="tt_account" inputmode="numeric" autocomplete="off" required maxlength="14" placeholder="P.sh. 5002123">
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="chk"><input type="checkbox" name="follow" required><span>Ndjek <a href="https://www.instagram.com/anduelgega" target="_blank" rel="noopener">@anduelgega</a> në Instagram</span></label>
+          <label class="chk"><input type="checkbox" name="agree" required><span>Jam mbi 18 vjeç dhe pranoj <a href="#rregullat">rregullat</a></span></label>
+          <div id="msg" role="alert"></div>
+          <button class="btn" type="submit" id="go">Regjistrohu falas</button>
+        </form>
+
+        <div class="done hide" id="done">
+          <h2 id="dhi">Je brenda!</h2>
+          <p class="sub" style="margin-bottom:6px">Shanset e tua për shortin e së dielës:</p>
+          <div class="big" id="dt">1</div>
+          <p class="sub" id="dref" style="margin:8px 0 0">Do më shumë shanse? Çdo shok që regjistrohet me linkun tënd të jep +1 shans.</p>
+          <div class="link"><input type="text" id="mylink" readonly aria-label="Linku yt i ftesës"><button type="button" id="copy">Kopjo</button></div>
+          <a class="btn wa" id="share" href="#" target="_blank" rel="noopener">Dërgoja shokëve në WhatsApp</a>
+          <div class="won hide" id="won"></div>
+          <button class="btn ghost" type="button" id="other">Regjistro një person tjetër</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <section class="blk"><div class="wrap">
+    <h2>Si funksionon</h2>
+    <div class="steps">
+      <div class="step"><h3>Regjistrohu</h3><p>Plotëso formularin një herë. Vlen për çdo javë, s'ke nevojë të regjistrohesh sërish.</p></div>
+      <div class="step"><h3>Fto shokët</h3><p>Merr linkun tënd. Çdo shok që regjistrohet me të të jep një shans më shumë.</p></div>
+      <div class="step"><h3>Shorti të dielën</h3><p>Fituesit zgjidhen rastësisht, dalin këtu në faqe dhe u shkruajmë në WhatsApp.</p></div>
+    </div>
+  </div></section>
+
+  <section class="blk hide" id="winners"><div class="wrap">
+    <h2 id="wh">Fituesit e javës së kaluar</h2>
+    <div class="wl" id="wl"></div>
+  </div></section>
+
+  <section class="blk" id="rregullat"><div class="wrap">
+    <details class="rules">
+      <summary>Rregullat e giveaway-it</summary>
+      <ol>
+        <li>Merr pjesë kushdo mbi 18 vjeç. Pjesëmarrja është falas.</li>
+        <li>Çdo person regjistrohet vetëm një herë: një email, një WhatsApp, një Instagram dhe një llogari Traders Trust. Regjistrimet e dyfishta ose të rreme hiqen, bashkë me shanset që sollën.</li>
+        <li>Për të fituar duhet të ndjekësh @anduelgega në Instagram dhe llogaria Traders Trust duhet të jetë e vërtetë dhe në emrin tënd. Stafi i kontrollon para se të japë çmimin.</li>
+        <li>Kushdo ka 1 shans, plus 1 shans për çdo shok që regjistrohet me linkun e tij.</li>
+        <li>Shorti bëhet çdo të diel në orën e shkruar lart. Del një fitues për çdo çmim dhe një person fiton vetëm një çmim në një short. Kush fiton nuk merr pjesë në 4 shortet e ardhshme.</li>
+        <li>Fituesve u shkruajmë në WhatsApp. Nëse fituesi nuk përgjigjet brenda 48 orëve ose nuk plotëson kushtet, çmimi shortohet sërish.</li>
+        <li>USDT dërgohen në portofolin që jep fituesi. Llogaria XPIPS hapet në emrin e fituesit. Roboti Gold EA jepet si licencë për një llogari MT5. Çmimet nuk këmbehen me para.</li>
+        <li>Të dhënat përdoren vetëm për giveaway-in dhe për t'u shkruar fituesve.</li>
+        <li>Anduel Gega mund t'i ndryshojë rregullat ose ta mbyllë giveaway-in, duke e njoftuar në këtë faqe.</li>
+      </ol>
+    </details>
+  </div></section>
+
+  <footer><div class="wrap"><span>© Anduel Gega</span><span><a href="/">Faqja kryesore</a> · <a href="https://www.instagram.com/anduelgega" target="_blank" rel="noopener">Instagram</a></span></div></footer>
+</div>
+
+<script>
+(function(){var b=document.querySelector('.burger'),m=document.getElementById('mmenu');if(!b||!m)return;
+b.addEventListener('click',function(){var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));m.hidden=o;});})();
+
+(function(){
+var API=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?(new URLSearchParams(location.search).get('api')||'http://127.0.0.1:3911'):'https://app.anduelgega.com';
+var $=function(id){return document.getElementById(id);};
+var store={get:function(k){try{return localStorage.getItem(k);}catch(e){return null;}},set:function(k,v){try{localStorage.setItem(k,v);}catch(e){}},del:function(k){try{localStorage.removeItem(k);}catch(e){}}};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
+// Dates in Albanian, Tirana time, without relying on the browser knowing Albanian.
+var DAYS=['e diel','e hënë','e martë','e mërkurë','e enjte','e premte','e shtunë'],MONTHS=['janar','shkurt','mars','prill','maj','qershor','korrik','gusht','shtator','tetor','nëntor','dhjetor'];
+function sqDate(iso,time){var p={};new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Tirane',weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(iso)).forEach(function(x){p[x.type]=x.value;});
+  var wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday);
+  return (time?DAYS[wd]+', ':'')+p.day+' '+MONTHS[p.month-1]+(time?', ora '+String(p.hour).padStart(2,'0')+':'+p.minute:'');}
+var ref=(new URLSearchParams(location.search).get('ref')||'').replace(/[^A-Za-z0-9]/g,'').slice(0,12);
+if(ref)store.set('gw_ref',ref);else ref=store.get('gw_ref')||'';
+if(ref&&!store.get('gw_code'))$('refnote').classList.remove('hide');
+
+// countdown to the next draw
+var next=null;
+function tick(){if(!next)return;var s=Math.max(0,Math.floor((next-Date.now())/1000));
+  $('cd').textContent=Math.floor(s/86400);$('ch').textContent=String(Math.floor(s%86400/3600)).padStart(2,'0');
+  $('cm').textContent=String(Math.floor(s%3600/60)).padStart(2,'0');$('cs').textContent=String(s%60).padStart(2,'0');
+  if(!s)$('when').textContent='po bëhet tani, live në Instagram';}
+setInterval(tick,1000);
+
+// prizes as tickets, the way Admin lists them
+function ticket(p){var m;
+  if((m=/XPIPS.*?(\d+\s*k)\b/i.exec(p)))return {c:'x',s:'XPIPS Instant',b:m[1].replace(/\s/g,'')};
+  if((m=/(\d+)\s*USDT/i.exec(p)))return {c:'u',s:'USDT',b:m[1]};
+  return {c:'r',s:'Falas',b:p.replace(/\s*falas\s*/i,' ').trim()};}
+function drawPrizes(list){var first=true;
+  $('tickets').innerHTML=list.map(function(p){var t=ticket(p),big=first&&t.c==='x';first=false;
+    return '<div class="tk '+t.c+(big?' big':'')+'"><small>'+(big?'Llogari ':'')+esc(t.s)+'</small><b>'+esc(t.b)+'</b></div>';}).join('');
+  var x=list.map(ticket),xp=x.filter(function(t){return t.c==='x';}),us=x.filter(function(t){return t.c==='u';});
+  var maxX=xp.length?Math.max.apply(null,xp.map(function(t){return parseInt(t.b,10);})):0,maxU=us.length?Math.max.apply(null,us.map(function(t){return +t.b;})):0;
+  var bits=[];if(maxX)bits.push('llogari XPIPS deri në '+maxX+'k');if(maxU)bits.push('deri në '+maxU+' USDT');if(x.some(function(t){return t.c==='r';}))bits.push('robot Gold EA falas');
+  $('lead').textContent='Regjistrohu një herë dhe je në çdo short. Çdo javë '+(list.length===1?'del 1 fitues':'dalin '+list.length+' fitues')+(bits.length?': '+bits.slice(0,-1).join(', ')+(bits.length>1?' dhe ':'')+bits[bits.length-1]:'')+'.';}
+
+function load(){fetch(API+'/api/giveaway').then(function(r){return r.json();}).then(function(d){
+  if(d.prizes&&d.prizes.length)drawPrizes(d.prizes);
+  next=new Date(d.next_draw).getTime();
+  $('when').textContent=sqDate(d.next_draw,true);
+  tick();
+  $('count').innerHTML=d.entrants>=25?'<b>'+Number(d.entrants).toLocaleString('en-US')+'</b> të regjistruar deri tani':'';
+  if(!d.on){$('go').disabled=true;$('go').textContent='Regjistrimi është mbyllur për momentin';}
+  if(d.last&&d.last.winners.length){var day=sqDate(d.last.drawn_at,false);
+    $('wh').textContent='Fituesit e shortit të '+day;
+    $('wl').innerHTML=d.last.winners.map(function(w){return '<div class="w"><b>'+esc(w.prize)+'</b><span>'+esc(w.name)+'<br>@'+esc(w.instagram)+'</span></div>';}).join('');
+    $('winners').classList.remove('hide');}
+}).catch(function(){});}
+load();
+
+// after entering: chances, invite link, prizes won
+function showMine(code){
+  var link=location.origin.replace(/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/,'https://anduelgega.com')+'/giveaway.html?ref='+code;
+  $('mylink').value=link;
+  $('share').href='https://wa.me/?text='+encodeURIComponent('Hyr në giveaway-in e Anduel Gega: çdo të diel shortohen llogari XPIPS deri në 50k, USDT dhe robot Gold EA falas. Regjistrohu këtu: '+link);
+  $('f').classList.add('hide');$('done').classList.remove('hide');
+  fetch(API+'/api/giveaway/me/'+encodeURIComponent(code)).then(function(r){if(r.status===404){store.del('gw_code');$('done').classList.add('hide');$('f').classList.remove('hide');return null;}return r.json();}).then(function(m){
+    if(!m)return;
+    $('dhi').textContent='Je brenda, '+m.name+'!';
+    $('dt').textContent=m.out?'0':m.tickets;
+    if(m.referrals)$('dref').textContent='Ke ftuar '+m.referrals+(m.referrals===1?' shok':' shokë')+'. Çdo shok tjetër që regjistrohet me linkun tënd të jep +1 shans.';
+    if(m.won&&m.won.length){$('won').innerHTML='Ke fituar: <b>'+m.won.map(function(w){return esc(w.prize);}).join(', ')+'</b>. Do të të shkruajmë në WhatsApp.';$('won').classList.remove('hide');}
+  }).catch(function(){});}
+var mine=store.get('gw_code');if(mine)showMine(mine);
+
+$('copy').onclick=function(){var i=$('mylink');i.select();var ok=false;
+  if(navigator.clipboard){navigator.clipboard.writeText(i.value).then(function(){$('copy').textContent='U kopjua';});ok=true;}
+  if(!ok){try{document.execCommand('copy');$('copy').textContent='U kopjua';}catch(e){}}};
+$('other').onclick=function(){store.del('gw_code');$('done').classList.add('hide');$('f').reset();$('msg').innerHTML='';$('f').classList.remove('hide');$('name').focus();};
+
+$('f').addEventListener('submit',function(ev){ev.preventDefault();
+  var f=ev.target,go=$('go'),msg=$('msg');msg.innerHTML='';
+  var body={name:f.name.value,email:f.email.value,phone:f.phone.value,instagram:f.instagram.value,tt_account:f.tt_account.value,website:f.website.value,
+    follow:f.follow.checked,agree:f.agree.checked,ref:ref};
+  go.disabled=true;go.textContent='Një moment…';
+  fetch(API+'/api/giveaway/enter',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+  .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
+  .then(function(x){if(!x.ok)throw new Error(x.j.error||'Diçka shkoi keq. Provo sërish.');
+    store.set('gw_code',x.j.code);store.del('gw_ref');showMine(x.j.code);load();
+    var c=$('card').getBoundingClientRect();if(c.top<0||c.top>innerHeight)$('card').scrollIntoView({behavior:'smooth',block:'start'});})
+  .catch(function(e){msg.innerHTML='<div class="err">'+esc(e.message==='Failed to fetch'?'S\u2019u lidh dot. Kontrollo internetin dhe provo sërish.':e.message)+'</div>';})
+  .then(function(){go.disabled=false;go.textContent='Regjistrohu falas';});
+});
+})();
+</script>
+</body>
+</html>
