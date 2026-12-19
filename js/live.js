@@ -28,6 +28,31 @@
     + '@media (prefers-reduced-motion:reduce){.agtoast{transition:opacity .2s}.offer-line i{animation:none}}';
   document.head.appendChild(css);
 
+  // ---- a customer's invite link (anduelgega.com/?ref=CODE): the code goes along on every link to the app, so the
+  // friend signs up with it (-10% for them, 20% for the customer). The giveaway page uses ?ref for its own invites.
+  var ref = '';
+  try {
+    if (!/giveaway/.test(location.pathname)) {
+      var r = (new URLSearchParams(location.search).get('ref') || '').toUpperCase();
+      if (/^[A-Z0-9_-]{3,30}$/.test(r)) {
+        localStorage.setItem('ag_ref', r);
+        fetch(API + '/api/ref/' + encodeURIComponent(r), { method: 'POST', mode: 'no-cors' }).catch(function () {});
+      }
+    }
+    ref = localStorage.getItem('ag_ref') || '';
+  } catch (x) { /* storage off: links stay as they are */ }
+  function withRef() {
+    if (!ref) return;
+    [].forEach.call(document.querySelectorAll('a[href^="https://app.anduelgega.com"]'), function (a) {
+      var h = a.getAttribute('href');
+      if (/[?&]ref=/.test(h)) return;
+      var i = h.indexOf('#'), base = i < 0 ? h : h.slice(0, i), hash = i < 0 ? '' : h.slice(i);
+      a.setAttribute('href', base + (base.indexOf('?') < 0 ? '?' : '&') + 'ref=' + encodeURIComponent(ref) + hash);
+    });
+  }
+  withRef();
+  document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href^="https://app.anduelgega.com"]'); if (a) withRef(); }, true);
+
   // ---- the offer and its countdown
   var endAt = 0;
   function left() {

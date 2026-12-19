@@ -101,6 +101,9 @@ input:focus{border-color:#E8C76A;box-shadow:0 0 0 3px rgba(232,194,98,.2)}
 .pb{flex:1;display:flex;align-items:center;justify-content:center;height:46px;border-radius:999px;font-size:14px;font-weight:800;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06)}
 .pb.igpost{border-color:rgba(225,48,108,.6);background:linear-gradient(180deg,rgba(225,48,108,.22),rgba(131,58,180,.14))}
 .pb.ttpost{border-color:rgba(37,244,238,.5);background:linear-gradient(180deg,rgba(37,244,238,.14),rgba(254,44,85,.14))}
+.offer{margin-top:14px;padding:14px;border-radius:12px;background:rgba(232,194,98,.14);border:1px solid rgba(232,194,98,.5);font-size:14px;line-height:1.5}
+.offer code{font:inherit;font-weight:900;color:#FFE9A8;letter-spacing:.04em}
+.offer .btn{margin-top:10px}
 .won{margin-top:14px;padding:12px 14px;border-radius:12px;background:rgba(232,194,98,.14);border:1px solid rgba(232,194,98,.5);font-size:14px}
 
 /* how it works, winners, rules */
@@ -225,6 +228,7 @@ footer a{color:rgba(255,255,255,.7)}
           <label class="chk"><input type="checkbox" name="ig_done" required><span>Bëra like, koment dhe share <a class="igpost" href="https://www.instagram.com/anduelgega" target="_blank" rel="noopener">postimit të giveaway-it në Instagram</a></span></label>
           <label class="chk"><input type="checkbox" name="tt_done" required><span>Bëra like, koment dhe share <a class="ttpost" href="https://www.tiktok.com/@anduelgega444" target="_blank" rel="noopener">postimit të giveaway-it në TikTok</a></span></label>
           <label class="chk"><input type="checkbox" name="agree" required><span>Jam mbi 18 vjeç dhe pranoj <a href="#rregullat">rregullat</a></span></label>
+          <label class="chk"><input type="checkbox" name="offers"><span>Dua të marr me email oferta për robotin Gold EA (opsionale)</span></label>
           <div id="msg" role="alert"></div>
           <button class="btn" type="submit" id="go">Regjistrohu falas</button>
         </form>
@@ -238,6 +242,7 @@ footer a{color:rgba(255,255,255,.7)}
           <a class="btn wa" id="share" href="#" target="_blank" rel="noopener">Dërgoja shokëve në WhatsApp</a>
           <p class="sub" style="margin:16px 0 0">Për të fituar në shortin e së dielës, bëj like, koment dhe share te postimi i giveaway-it i kësaj jave:</p>
           <div class="posts"><a class="pb igpost" href="https://www.instagram.com/anduelgega" target="_blank" rel="noopener">Instagram</a><a class="pb ttpost" href="https://www.tiktok.com/@anduelgega444" target="_blank" rel="noopener">TikTok</a></div>
+          <div class="offer hide" id="offer"></div>
           <div class="won hide" id="won"></div>
           <button class="btn ghost" type="button" id="other">Regjistro një person tjetër</button>
         </div>
@@ -271,7 +276,8 @@ footer a{color:rgba(255,255,255,.7)}
         <li>Shorti bëhet çdo të diel në orën e shkruar lart. Del një fitues për çdo çmim dhe një person fiton vetëm një çmim në një short. Kush fiton nuk merr pjesë në 4 shortet e ardhshme.</li>
         <li>Fituesve u shkruajmë në WhatsApp. Nëse fituesi nuk përgjigjet brenda 48 orëve ose nuk plotëson kushtet, çmimi shortohet sërish.</li>
         <li>USDT dërgohen në portofolin që jep fituesi. Llogaria XPIPS hapet në emrin e fituesit. Roboti Gold EA jepet si licencë për një llogari MT5. Çmimet nuk këmbehen me para.</li>
-        <li>Të dhënat përdoren vetëm për giveaway-in dhe për t'u shkruar fituesve.</li>
+        <li>Pas çdo shorti, kush nuk fiton merr një kod personal −30% për robotin Gold EA. Kodi shfaqet në këtë faqe, vlen 48 orë dhe përdoret për një blerje.</li>
+        <li>Të dhënat përdoren për giveaway-in dhe për t'u shkruar fituesve. Oferta me email dërgojmë vetëm kur e zgjedh vetë në formular, dhe nga çdo email mund të çregjistrohesh me një klik.</li>
         <li>Anduel Gega mund t'i ndryshojë rregullat ose ta mbyllë giveaway-in, duke e njoftuar në këtë faqe.</li>
         <li>Ky giveaway organizohet nga Anduel Gega. Nuk sponsorizohet, nuk drejtohet dhe nuk lidhet në asnjë mënyrë me Instagram, Meta apo TikTok, dhe çdo pjesëmarrës i liron ata nga çdo përgjegjësi.</li>
       </ol>
@@ -348,6 +354,13 @@ function showMine(code){
     $('dhi').textContent='Je brenda, '+m.name+'!';
     $('dt').textContent=m.out?'0':m.tickets;
     if(m.referrals)$('dref').textContent='Ke ftuar '+m.referrals+(m.referrals===1?' shok':' shokë')+'. Çdo shok tjetër që regjistrohet me linkun tënd të jep +1 shans.';
+    if(m.offer&&!(m.won&&m.won.length)){var o=m.offer,end=new Date(o.expires_at).getTime();
+      $('offer').innerHTML='Nuk fitove këtë javë, por ke <b>\u2212'+o.value+'%</b> për robotin Gold EA me kodin tënd: <code>'+esc(o.code)+'</code>. Vlen edhe <b id="ocd"></b>.'
+        +'<a class="btn" href="https://app.anduelgega.com/?kod='+encodeURIComponent(o.code)+'#/bli">Merre me \u2212'+o.value+'%</a>';
+      $('offer').classList.remove('hide');
+      var otick=function(){var s=Math.max(0,Math.floor((end-Date.now())/1000)),h=Math.floor(s/3600),mm=Math.floor(s%3600/60);
+        var el=$('ocd');if(el)el.textContent=s?(h?h+' orë e ':'')+mm+' min':'pak minuta';};
+      otick();setInterval(otick,30000);}
     if(m.won&&m.won.length){$('won').innerHTML='Ke fituar: <b>'+m.won.map(function(w){return esc(w.prize);}).join(', ')+'</b>. Do të të shkruajmë në WhatsApp.';$('won').classList.remove('hide');}
   }).catch(function(){});}
 var mine=store.get('gw_code');if(mine)showMine(mine);
@@ -360,7 +373,7 @@ $('other').onclick=function(){store.del('gw_code');$('done').classList.add('hide
 $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var f=ev.target,go=$('go'),msg=$('msg');msg.innerHTML='';
   var body={name:f.name.value,email:f.email.value,phone:f.phone.value,instagram:f.instagram.value,tiktok:f.tiktok.value,tt_account:f.tt_account.value,website:f.website.value,
-    follow:f.follow.checked,ig_done:f.ig_done.checked,tt_done:f.tt_done.checked,agree:f.agree.checked,ref:ref};
+    follow:f.follow.checked,ig_done:f.ig_done.checked,tt_done:f.tt_done.checked,agree:f.agree.checked,offers:f.offers.checked,ref:ref};
   go.disabled=true;go.textContent='Një moment…';
   fetch(API+'/api/giveaway/enter',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
   .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
