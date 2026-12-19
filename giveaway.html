@@ -97,12 +97,16 @@ input:focus{border-color:#E8C76A;box-shadow:0 0 0 3px rgba(232,194,98,.2)}
 .done .link{display:flex;gap:8px;margin-top:14px}
 .done .link input{margin:0;font-size:14px}
 .done .link button{flex:none;height:48px;padding:0 16px;border-radius:12px;border:1px solid rgba(232,194,98,.6);background:rgba(232,194,98,.12);color:#FFE9A8;font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+.posts{display:flex;gap:10px;margin-top:10px}
+.pb{flex:1;display:flex;align-items:center;justify-content:center;height:46px;border-radius:999px;font-size:14px;font-weight:800;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06)}
+.pb.igpost{border-color:rgba(225,48,108,.6);background:linear-gradient(180deg,rgba(225,48,108,.22),rgba(131,58,180,.14))}
+.pb.ttpost{border-color:rgba(37,244,238,.5);background:linear-gradient(180deg,rgba(37,244,238,.14),rgba(254,44,85,.14))}
 .won{margin-top:14px;padding:12px 14px;border-radius:12px;background:rgba(232,194,98,.14);border:1px solid rgba(232,194,98,.5);font-size:14px}
 
 /* how it works, winners, rules */
 section.blk{padding:56px 0;border-top:1px solid rgba(255,255,255,.07)}
 section.blk h2{margin:0 0 22px;font-size:34px;letter-spacing:-.025em}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
 .step{padding:22px;border-radius:22px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09)}
 .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;margin-bottom:14px;font-weight:900;color:#1F1605;background:linear-gradient(180deg,#FFF0B8,#C9A24A)}
 .step h3{margin:0 0 6px;font-size:19px}
@@ -126,7 +130,7 @@ footer a{color:rgba(255,255,255,.7)}
   .card{position:static;scroll-margin-top:80px}
   .btn.mob{display:flex}
   h1{font-size:52px}
-  .wl{grid-template-columns:1fr 1fr}
+  .wl,.steps{grid-template-columns:1fr 1fr}
 }
 @media (max-width:760px){
   .links{display:none}
@@ -211,10 +215,14 @@ footer a{color:rgba(255,255,255,.7)}
           <input type="tel" id="phone" name="phone" autocomplete="tel" required maxlength="24" placeholder="+355 69 123 4567">
           <label class="f" for="instagram">Instagram</label>
           <input type="text" id="instagram" name="instagram" autocomplete="off" autocapitalize="off" required maxlength="80" placeholder="@username">
+          <label class="f" for="tiktok">TikTok</label>
+          <input type="text" id="tiktok" name="tiktok" autocomplete="off" autocapitalize="off" required maxlength="80" placeholder="@username">
           <label class="f" for="tt">Numri i llogarisë MT5 te Traders Trust<span class="hint">Nuk ke llogari? <a href="https://www.traderstrust.com" target="_blank" rel="noopener">Hape këtu</a>, pastaj shkruaj numrin.</span></label>
           <input type="text" id="tt" name="tt_account" inputmode="numeric" autocomplete="off" required maxlength="14" placeholder="P.sh. 5002123">
           <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
           <label class="chk"><input type="checkbox" name="follow" required><span>Ndjek <a href="https://www.instagram.com/anduelgega" target="_blank" rel="noopener">@anduelgega</a> në Instagram</span></label>
+          <label class="chk"><input type="checkbox" name="ig_done" required><span>Bëra like, koment dhe share <a class="igpost" href="https://www.instagram.com/anduelgega" target="_blank" rel="noopener">postimit të giveaway-it në Instagram</a></span></label>
+          <label class="chk"><input type="checkbox" name="tt_done" required><span>Bëra like, koment dhe share <a class="ttpost" href="https://www.tiktok.com/@anduelgega444" target="_blank" rel="noopener">postimit të giveaway-it në TikTok</a></span></label>
           <label class="chk"><input type="checkbox" name="agree" required><span>Jam mbi 18 vjeç dhe pranoj <a href="#rregullat">rregullat</a></span></label>
           <div id="msg" role="alert"></div>
           <button class="btn" type="submit" id="go">Regjistrohu falas</button>
@@ -227,6 +235,8 @@ footer a{color:rgba(255,255,255,.7)}
           <p class="sub" id="dref" style="margin:8px 0 0">Do më shumë shanse? Çdo shok që regjistrohet me linkun tënd të jep +1 shans.</p>
           <div class="link"><input type="text" id="mylink" readonly aria-label="Linku yt i ftesës"><button type="button" id="copy">Kopjo</button></div>
           <a class="btn wa" id="share" href="#" target="_blank" rel="noopener">Dërgoja shokëve në WhatsApp</a>
+          <p class="sub" style="margin:16px 0 0">Për të fituar në shortin e së dielës, bëj like, koment dhe share te postimi i giveaway-it i kësaj jave:</p>
+          <div class="posts"><a class="pb igpost" href="https://www.instagram.com/anduelgega" target="_blank" rel="noopener">Instagram</a><a class="pb ttpost" href="https://www.tiktok.com/@anduelgega444" target="_blank" rel="noopener">TikTok</a></div>
           <div class="won hide" id="won"></div>
           <button class="btn ghost" type="button" id="other">Regjistro një person tjetër</button>
         </div>
@@ -237,6 +247,7 @@ footer a{color:rgba(255,255,255,.7)}
   <section class="blk"><div class="wrap">
     <h2>Si funksionon</h2>
     <div class="steps">
+      <div class="step"><h3>Like, koment, share</h3><p>Te postimi i giveaway-it në <a class="igpost" href="https://www.instagram.com/anduelgega" target="_blank" rel="noopener" style="color:#E8C76A;text-decoration:underline">Instagram</a> dhe në <a class="ttpost" href="https://www.tiktok.com/@anduelgega444" target="_blank" rel="noopener" style="color:#E8C76A;text-decoration:underline">TikTok</a>. Ndiq edhe @anduelgega.</p></div>
       <div class="step"><h3>Regjistrohu</h3><p>Plotëso formularin një herë. Vlen për çdo javë, s'ke nevojë të regjistrohesh sërish.</p></div>
       <div class="step"><h3>Fto shokët</h3><p>Merr linkun tënd. Çdo shok që regjistrohet me të të jep një shans më shumë.</p></div>
       <div class="step"><h3>Shorti të dielën</h3><p>Fituesit zgjidhen rastësisht, dalin këtu në faqe dhe u shkruajmë në WhatsApp.</p></div>
@@ -254,13 +265,14 @@ footer a{color:rgba(255,255,255,.7)}
       <ol>
         <li>Merr pjesë kushdo mbi 18 vjeç. Pjesëmarrja është falas.</li>
         <li>Çdo person regjistrohet vetëm një herë: një email, një WhatsApp, një Instagram dhe një llogari Traders Trust. Regjistrimet e dyfishta ose të rreme hiqen, bashkë me shanset që sollën.</li>
-        <li>Për të fituar duhet të ndjekësh @anduelgega në Instagram dhe llogaria Traders Trust duhet të jetë e vërtetë dhe në emrin tënd. Stafi i kontrollon para se të japë çmimin.</li>
+        <li>Për të fituar duhet të ndjekësh @anduelgega në Instagram, të kesh bërë like, koment dhe share te postimi i giveaway-it i asaj jave në Instagram dhe në TikTok, dhe llogaria Traders Trust duhet të jetë e vërtetë dhe në emrin tënd. Stafi i kontrollon para se të japë çmimin.</li>
         <li>Kushdo ka 1 shans, plus 1 shans për çdo shok që regjistrohet me linkun e tij.</li>
         <li>Shorti bëhet çdo të diel në orën e shkruar lart. Del një fitues për çdo çmim dhe një person fiton vetëm një çmim në një short. Kush fiton nuk merr pjesë në 4 shortet e ardhshme.</li>
         <li>Fituesve u shkruajmë në WhatsApp. Nëse fituesi nuk përgjigjet brenda 48 orëve ose nuk plotëson kushtet, çmimi shortohet sërish.</li>
         <li>USDT dërgohen në portofolin që jep fituesi. Llogaria XPIPS hapet në emrin e fituesit. Roboti Gold EA jepet si licencë për një llogari MT5. Çmimet nuk këmbehen me para.</li>
         <li>Të dhënat përdoren vetëm për giveaway-in dhe për t'u shkruar fituesve.</li>
         <li>Anduel Gega mund t'i ndryshojë rregullat ose ta mbyllë giveaway-in, duke e njoftuar në këtë faqe.</li>
+        <li>Ky giveaway organizohet nga Anduel Gega. Nuk sponsorizohet, nuk drejtohet dhe nuk lidhet në asnjë mënyrë me Instagram, Meta apo TikTok, dhe çdo pjesëmarrës i liron ata nga çdo përgjegjësi.</li>
       </ol>
     </details>
   </div></section>
@@ -309,6 +321,8 @@ function drawPrizes(list){var first=true;
 
 function load(){fetch(API+'/api/giveaway').then(function(r){return r.json();}).then(function(d){
   if(d.prizes&&d.prizes.length)drawPrizes(d.prizes);
+  [].forEach.call(document.querySelectorAll('.igpost'),function(a){if(d.ig_post)a.href=d.ig_post;});
+  [].forEach.call(document.querySelectorAll('.ttpost'),function(a){if(d.tt_post)a.href=d.tt_post;});
   next=new Date(d.next_draw).getTime();
   $('when').textContent=sqDate(d.next_draw,true);
   tick();
@@ -343,8 +357,8 @@ $('other').onclick=function(){store.del('gw_code');$('done').classList.add('hide
 
 $('f').addEventListener('submit',function(ev){ev.preventDefault();
   var f=ev.target,go=$('go'),msg=$('msg');msg.innerHTML='';
-  var body={name:f.name.value,email:f.email.value,phone:f.phone.value,instagram:f.instagram.value,tt_account:f.tt_account.value,website:f.website.value,
-    follow:f.follow.checked,agree:f.agree.checked,ref:ref};
+  var body={name:f.name.value,email:f.email.value,phone:f.phone.value,instagram:f.instagram.value,tiktok:f.tiktok.value,tt_account:f.tt_account.value,website:f.website.value,
+    follow:f.follow.checked,ig_done:f.ig_done.checked,tt_done:f.tt_done.checked,agree:f.agree.checked,ref:ref};
   go.disabled=true;go.textContent='Një moment…';
   fetch(API+'/api/giveaway/enter',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
   .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
