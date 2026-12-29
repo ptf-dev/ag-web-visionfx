@@ -31,7 +31,6 @@
   .bub.c3{order:8}
   .bub.tradin{order:9}
   .bub.panel{order:3}
-  .bub.gw{order:0}
   .bub.r2{order:2}
   .bub .ic{width:50px;height:50px}
   h1{font-size:30px!important}
@@ -42,6 +41,26 @@
   .pill{width:100%}
 }
 [hidden]{display:none!important}
+/* giveaway: a solid gold band right under the banner, the only one on the page */
+.gwb{margin:28px auto 0;color:#1F1605}
+.gwb .wrap{box-sizing:border-box}
+.gwb>.wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center;max-width:1180px;padding:40px;border-radius:36px;background:radial-gradient(520px 300px at 12% 0%,rgba(255,255,255,.55),rgba(255,255,255,0) 70%),linear-gradient(150deg,#FFF0B8,#EDC257 50%,#C08F2C)}
+.gwb h2{margin:0;font-size:54px;line-height:1;letter-spacing:-.035em;font-weight:900}
+.gwb p{margin:14px 0 24px;font-size:18px;line-height:1.45;font-weight:500;max-width:440px}
+.gwcta{display:inline-flex;align-items:center;justify-content:center;height:58px;padding:0 34px;border-radius:999px;background:#17110A;color:#FFE9A8!important;font-size:17px;font-weight:800;transition:transform .2s}
+.gwcta:hover{transform:translateY(-2px)}
+.gwcta:focus-visible{outline:3px solid #17110A;outline-offset:3px}
+.gwd{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:19px;font-weight:800}
+.gwd>span::first-letter{text-transform:uppercase}
+.gwc{display:flex;gap:6px}
+.gwc div{min-width:52px;padding:7px 4px;text-align:center;border-radius:12px;background:#17110A;color:rgba(255,233,168,.75);font-size:12px;font-weight:600}
+.gwc b{display:block;font-size:22px;line-height:1.1;font-weight:900;color:#FFE9A8;font-variant-numeric:tabular-nums}
+.gwb ul{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.gwb li{padding:10px 6px;text-align:center;border-radius:14px;background:rgba(255,255,255,.42);font-size:13px;font-weight:700}
+.gwb li b{display:block;font-size:26px;line-height:1.1;font-weight:900;letter-spacing:-.03em}
+.gwb li.w{grid-column:1/-1;font-size:17px;font-weight:900}
+@media (max-width:900px){.gwb{padding:0 16px}.gwb>.wrap{grid-template-columns:1fr;gap:26px;padding:26px 20px;border-radius:28px}.gwb h2{font-size:42px}.gwb p{font-size:17px;margin:10px 0 18px}.gwcta{width:100%;box-sizing:border-box}}
+@media (max-width:360px){.gwb h2{font-size:36px}.gwb li b{font-size:22px}}
 .np{display:inline-flex;align-items:center;height:40px;padding:0 18px;border-radius:999px;font-size:14px;font-weight:700;color:#fff!important;text-shadow:none!important;border:1px solid;backdrop-filter:blur(10px);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 10px 24px -12px rgba(0,0,0,.8);transition:transform .25s,box-shadow .25s,filter .25s}
 .np:hover{transform:translateY(-2px);filter:brightness(1.15)}
 .np-gold{background:linear-gradient(180deg,rgba(255,240,190,.28),rgba(232,194,98,.14));border-color:rgba(232,194,98,.6);color:#FFE9A8!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 0 22px -6px rgba(232,194,98,.7)}
@@ -253,10 +272,10 @@ img,svg,video{max-width:100%}
       </div>
     </div>
     <nav id="mmenu" class="mmenu" aria-label="Menu" hidden>
+      <a class="np np-gold" href="giveaway.html">Giveaway</a>
       <a class="np np-panel" href="https://app.anduelgega.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Hyr në panel</a>
       <a class="np np-gold" href="#goldea">Gold EA</a>
-      <a class="np np-gold" href="giveaway.html">Giveaway çdo të diel</a>
-      <a class="np np-blue" href="#linket">Kursi falas</a>
+            <a class="np np-blue" href="#linket">Kursi falas</a>
       <a class="np np-purple" href="#robotet">Robotët</a>
       <a class="np np-teal" href="#linket">Brokerat</a>
       <a class="np np-rose" href="#rreth">Kush jam</a>
@@ -273,6 +292,19 @@ img,svg,video{max-width:100%}
       <div class="chips"><span>12+ vite trading</span><span>5000+ anëtarë</span><span style="border-color:rgba(232,194,98,.6);color:#E8C76A">+$111,103 me Gold EA në 6 muaj</span></div>
     </div></div>
   </section>
+
+  <!-- GIVEAWAY (giveaway.html, entries and draws in app.anduelgega.com). Title and date follow the next draw set in Admin. -->
+  <section id="giveaway" class="gwb" aria-labelledby="gwt"><div class="wrap">
+    <div class="gwl">
+      <h2 id="gwt">Giveaway i fundvitit</h2>
+      <p id="gwp">Komento te postimi në Instagram, TikTok ose YouTube, shkruaj username-in tënd dhe je në short. Falas.</p>
+      <a class="gwcta" href="giveaway.html#card">Regjistrohu falas</a>
+    </div>
+    <div class="gwr">
+      <div class="gwd"><span id="gww">31 dhjetor, ora 20:00</span><div class="gwc" id="gwc" hidden><div><b></b>ditë</div><div><b></b>orë</div><div><b></b>min</div><div><b></b>sek</div></div></div>
+      <ul id="gwz"><li><b>50k</b>XPIPS</li><li><b>25k</b>XPIPS</li><li><b>10k</b>XPIPS</li><li><b>5k</b>XPIPS</li><li><b>200</b>USDT</li><li><b>150</b>USDT</li><li><b>100</b>USDT</li><li><b>50</b>USDT</li><li class="w">Robot Gold EA</li></ul>
+    </div>
+  </div></section>
 
   <!-- GOLD EA: everything about the robots in one place, right after the banner -->
   <section id="goldea" style="background: linear-gradient(180deg, #0B0A08, #141008 55%, #0A0D14); border-top: 1px solid rgba(232,194,98,.25); border-bottom: 1px solid rgba(255,255,255,.06); padding: 100px 0">
@@ -385,13 +417,6 @@ img,svg,video{max-width:100%}
     </div>
 
     <div class="grid">
-      <!-- GIVEAWAY (giveaway.html, entries and draws in app.anduelgega.com) -->
-      <a class="bub gold c12 gw d1" href="giveaway.html" style="flex-direction: row; align-items: center; gap: 18px; padding: 22px 28px; min-height: 0; grid-row: span 1">
-        <div class="ic" aria-hidden="true" style="margin: 0; width: 54px; height: 54px; flex: none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1F1605" stroke-width="2.2"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8S10.5 3 7.5 4.2C5.6 5 6.6 8 12 8zm0 0s1.5-5 4.5-3.8C18.4 5 17.4 8 12 8z"/></svg></div>
-        <div style="flex: 1; min-width: 0"><span class="tag">Falas</span><h3 style="font-size: 22px">Giveaway çdo të diel</h3><p style="font-size: 14px">Llogari XPIPS deri në 50k, USDT dhe robot Gold EA. Regjistrohu një herë, je në çdo short.</p></div>
-        <span class="go" style="flex: none; margin: 0">Hyr →</span>
-      </a>
-
       <!-- KURSI -->
       <div class="bub blue c12 d1 kurs" style="grid-row: span 2">
         <div class="ic" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div>
@@ -521,6 +546,30 @@ var f=function(n){return Number(n).toLocaleString('en-US');};
 if(d.accounts)document.getElementById('ea-accounts').textContent=f(d.accounts);
 if(d.profit>0){document.getElementById('ea-profit').textContent='$'+f(d.profit);document.getElementById('ea-profit-box').style.display='';}
 }).catch(function(){});})();
+</script>
+<script>
+// Giveaway band: next draw, prizes and countdown from the app. Without an answer the year-end text stays as written.
+(function(){
+var API=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?(new URLSearchParams(location.search).get('api')||'http://127.0.0.1:3911'):'https://app.anduelgega.com';
+var $=function(i){return document.getElementById(i);},M=['janar','shkurt','mars','prill','maj','qershor','korrik','gusht','shtator','tetor','nëntor','dhjetor'];
+if(!window.fetch||!$('giveaway'))return;
+fetch(API+'/api/giveaway').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+  if(!d.on){$('giveaway').hidden=true;return;}
+  var end=new Date(d.next_draw).getTime(),p={};
+  new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Tirane',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(end)).forEach(function(x){p[x.type]=x.value;});
+  $('gww').textContent=(d.year_end?'':'E diel, ')+p.day+' '+M[p.month-1]+', ora '+p.hour+':'+p.minute;
+  if(!d.year_end)$('gwt').textContent='Giveaway çdo të diel';
+  var ul=$('gwz');ul.textContent='';
+  d.prizes.forEach(function(t){var li=document.createElement('li'),x=/XPIPS.*?(\d+)\s*k\b/i.exec(t),u=/(\d+)\s*USDT/i.exec(t);
+    if(x||u){var b=document.createElement('b');b.textContent=x?x[1]+'k':u[1];li.appendChild(b);li.appendChild(document.createTextNode(x?'XPIPS':'USDT'));}
+    else{li.className='w';li.textContent=t.replace(/\s*falas\s*/i,' ').trim();}
+    ul.appendChild(li);});
+  var bs=$('gwc').querySelectorAll('b');
+  (function tick(){var s=Math.floor((end-Date.now())/1000);if(s<=0){$('gwc').hidden=true;return;}
+    [Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60].forEach(function(v,i){bs[i].textContent=i?String(v).padStart(2,'0'):v;});
+    $('gwc').hidden=false;setTimeout(tick,1000);})();
+}).catch(function(){});
+})();
 </script>
 </body>
 </html>
