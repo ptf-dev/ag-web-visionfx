@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Giveaway i fundvitit — Anduel Gega</title>
-<meta name="description" content="Shorti më 31 dhjetor, ora 20:00: llogari XPIPS deri në 50k, deri në 200 USDT dhe robot Gold EA falas.">
+<meta name="description" content="Shorti më 31 dhjetor, ora 20:00: llogari XPIPS deri në 100k, 100 USDT për 10 veta dhe robot Gold EA falas.">
 <link rel="canonical" href="https://anduelgega.com/giveaway.html">
 <meta property="og:title" content="Giveaway i fundvitit — Anduel Gega">
-<meta property="og:description" content="Llogari XPIPS deri në 50k, deri në 200 USDT dhe robot Gold EA falas. Shorti më 31 dhjetor, ora 20:00.">
+<meta property="og:description" content="Llogari XPIPS deri në 100k, 100 USDT për 10 veta dhe robot Gold EA falas. Shorti më 31 dhjetor, ora 20:00.">
 <meta property="og:image" content="https://anduelgega.com/images/og.jpg">
 <meta property="og:url" content="https://anduelgega.com/giveaway.html">
 <meta name="theme-color" content="#0A0D14">
@@ -193,7 +193,7 @@ fieldset.net legend{padding:0 8px;margin-left:-8px;font-size:15px;font-weight:80
     <div class="hero">
       <div>
         <h1>Giveaway<br><em><span class="ye">i fundvitit</span><span class="wk">çdo të diel</span></em></h1>
-        <p class="lead" id="lead">Më 31 dhjetor në orën 20:00 dalin 9 fitues: llogari XPIPS deri në 50k, deri në 200 USDT dhe robot Gold EA falas.</p>
+        <p class="lead" id="lead">Më 31 dhjetor në orën 20:00 dalin 22 fitues: llogari XPIPS deri në 100k, 100 USDT për 10 veta dhe robot Gold EA falas.</p>
 
         <div class="draw" aria-live="polite">
           <div class="when">Shorti i radhës<b id="when">31 dhjetor, ora 20:00</b></div>
@@ -205,15 +205,28 @@ fieldset.net legend{padding:0 8px;margin-left:-8px;font-size:15px;font-weight:80
         <a class="btn mob" href="#card">Regjistrohu falas</a>
 
         <div class="tickets" id="tickets" aria-label="Çmimet">
-          <div class="tk x big"><small>Llogari XPIPS Instant</small><b>50k</b></div>
+          <div class="tk x big"><small>Llogari XPIPS Instant</small><b>100k</b></div>
+          <div class="tk x"><small>XPIPS Instant</small><b>50k</b></div>
+          <div class="tk x"><small>XPIPS Instant</small><b>50k</b></div>
+          <div class="tk x"><small>XPIPS Instant</small><b>25k</b></div>
           <div class="tk x"><small>XPIPS Instant</small><b>25k</b></div>
           <div class="tk x"><small>XPIPS Instant</small><b>10k</b></div>
-          <div class="tk x"><small>XPIPS Instant</small><b>5k</b></div>
-          <div class="tk u"><small>USDT</small><b>200</b></div>
-          <div class="tk u"><small>USDT</small><b>150</b></div>
+          <div class="tk x"><small>XPIPS Instant</small><b>10k</b></div>
+          <div class="tk x"><small>XPIPS Instant</small><b>10k</b></div>
+          <div class="tk x"><small>XPIPS Instant</small><b>10k</b></div>
+          <div class="tk x"><small>XPIPS Instant</small><b>10k</b></div>
           <div class="tk u"><small>USDT</small><b>100</b></div>
-          <div class="tk u"><small>USDT</small><b>50</b></div>
-          <div class="tk r"><small>Falas</small><b>Robot Gold EA</b></div>
+          <div class="tk u"><small>USDT</small><b>100</b></div>
+          <div class="tk u"><small>USDT</small><b>100</b></div>
+          <div class="tk u"><small>USDT</small><b>100</b></div>
+          <div class="tk u"><small>USDT</small><b>100</b></div>
+          <div class="tk u"><small>USDT</small><b>100</b></div>
+          <div class="tk u"><small>USDT</small><b>100</b></div>
+          <div class="tk u"><small>USDT</small><b>100</b></div>
+          <div class="tk u"><small>USDT</small><b>100</b></div>
+          <div class="tk u"><small>USDT</small><b>100</b></div>
+          <div class="tk r"><small>Falas</small><b>Robot Gold EA Vision Pro</b></div>
+          <div class="tk r"><small>Falas</small><b>Robot Gold EA Vision</b></div>
         </div>
       </div>
 
@@ -343,7 +356,7 @@ function drawPrizes(list){var first=true;
     return '<div class="tk '+t.c+(big?' big':'')+'"><small>'+(big?'Llogari ':'')+esc(t.s)+'</small><b>'+esc(t.b)+'</b></div>';}).join('');
   var x=list.map(ticket),xp=x.filter(function(t){return t.c==='x';}),us=x.filter(function(t){return t.c==='u';});
   var maxX=xp.length?Math.max.apply(null,xp.map(function(t){return parseInt(t.b,10);})):0,maxU=us.length?Math.max.apply(null,us.map(function(t){return +t.b;})):0;
-  var bits=[];if(maxX)bits.push('llogari XPIPS deri në '+maxX+'k');if(maxU)bits.push('deri në '+maxU+' USDT');if(x.some(function(t){return t.c==='r';}))bits.push('robot Gold EA falas');
+  var bits=[];if(maxX)bits.push('llogari XPIPS deri në '+maxX+'k');if(maxU)bits.push(us.length>1&&us.every(function(t){return +t.b===maxU;})?maxU+' USDT për '+us.length+' veta':'deri në '+maxU+' USDT');if(x.some(function(t){return t.c==='r';}))bits.push('robot Gold EA falas');
   $('lead').textContent=(ye?'Më 31 dhjetor në orën '+yeHour+' ':'Regjistrohu një herë dhe je në çdo short. Çdo javë ')+(list.length===1?'del 1 fitues':'dalin '+list.length+' fitues')+(bits.length?': '+bits.slice(0,-1).join(', ')+(bits.length>1?' dhe ':'')+bits[bits.length-1]:'')+'.';}
 
 // where they commented: the label, the link to the post and the ticks follow the choice
@@ -377,7 +390,7 @@ load();
 function showMine(code){
   var link=location.origin.replace(/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/,'https://anduelgega.com')+'/giveaway.html?ref='+code;
   $('mylink').value=link;
-  $('share').href='https://wa.me/?text='+encodeURIComponent('Hyr në giveaway-in e Anduel Gega: '+(ye?'më 31 dhjetor':'çdo të diel')+' shortohen llogari XPIPS deri në 50k, USDT dhe robot Gold EA falas. Regjistrohu këtu: '+link);
+  $('share').href='https://wa.me/?text='+encodeURIComponent('Hyr në giveaway-in e Anduel Gega: '+(ye?'më 31 dhjetor':'çdo të diel')+' shortohen llogari XPIPS deri në 100k, USDT dhe robot Gold EA falas. Regjistrohu këtu: '+link);
   $('f').classList.add('hide');$('done').classList.remove('hide');
   fetch(API+'/api/giveaway/me/'+encodeURIComponent(code)).then(function(r){if(r.status===404){store.del('gw_code');$('done').classList.add('hide');$('f').classList.remove('hide');return null;}return r.json();}).then(function(m){
     if(!m)return;
